@@ -17,7 +17,7 @@
 | P1 | Gloss choice, Qwen2.5-1.5B base, raw and calibrated | pilot on 586 rows done 2026-12-28: G1 fails (see [p1_gloss_choice](p1_gloss_choice/README.md)); full sample not run |
 | Multiple choice, v1 | Does the model follow meaning or writing style? | Qwen2.5-1.5B and 7B-Instruct run 2026-12-30: **test not valid** under its own rules (pre-modern rows 35% and 48% old, needed 70%) |
 | Multiple choice, v2 | Same period and style, different meaning | rows labelled 2026-12-30 (`labels/labels_senses_v2_silver.tsv`); 20% human check [ready to send](labels/validation/README.md), not started; [rules locked](mc_test_v2/RULES.md), then run on 4 models 2026-12-30: all four [use more than period and style](mc_test_v2/README.md) (meaning or topic), provisional until the human check |
-| P2 | Hidden-state vectors, prototypes, stable-word control | probe pilot: [rules locked](p2_probe/RULES.md) and run on Qwen 7B 2026-12-30: [sense decodable at the target word beyond surface clues](p2_probe/README.md), but the gain is not secure for 交通 alone; undecided at the passage end; provisional. [P2.1 control](p2_1_target_control/RULES.md) locked, not run. Prototypes and stable words not started |
+| P2 | Hidden-state vectors, prototypes, stable-word control | probe pilot: [rules locked](p2_probe/RULES.md) and run on Qwen 7B 2026-12-30: [sense decodable at the target word beyond surface clues](p2_probe/README.md), but the gain is not secure for 交通 alone; undecided at the passage end; provisional. [P2.1 control](p2_1_target_control/README.md) undecided: most of the effect comes from the preceding text, not the word. Prototypes and stable words not started |
 | P3 | Link P1 and P2 | first exploratory look in the P2 pilot: no sign that the model knows more than it answers |
 
 ## Folders
@@ -30,7 +30,7 @@
 | [mc_test/](mc_test/README.md) | Multiple-choice test, version 1: finished |
 | [mc_test_v2/](mc_test_v2/README.md) | Version 2: run on NCHC, provisional results |
 | [p2_probe/](p2_probe/README.md) | P2 pilot: is the sense in the hidden states? First results |
-| [p2_1_target_control/](p2_1_target_control/README.md) | P2.1: is the P2 effect specific to the target word? Rules locked, not run |
+| [p2_1_target_control/](p2_1_target_control/README.md) | P2.1: is the P2 effect specific to the target word? Undecided |
 | `external/` | Trimmed copy of the moedict dictionary data |
 
 Known data problems (false hits, misdated rows, OCR) are listed in [data/README.md](data/README.md).
