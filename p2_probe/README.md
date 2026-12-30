@@ -11,7 +11,9 @@
 
 Mean of 經濟 and 交通, layers 10 to 18. Target per word: 經濟 0.99 (gain +0.11), 交通 0.92 (+0.05); 發明, reported separately, 1.00. Both checks passed (layer 0 exactly 0.50; shuffled labels 0.49 and 0.51).
 
-- **The baselines are strong too.** Vocabulary alone reaches 0.87, so most of the separation is also available from the surrounding words. The gain is modest, and smallest for 交通.
+- **High decodability is robust; the gain over the baselines is less secure.** Vocabulary alone reaches 0.87. The gain is clear for 經濟 (+0.11 [0.03, 0.16]) but not for 交通 alone (+0.05 [−0.04, 0.16]).
+- **On the 142 rows not used in version 1** the probe still gives 0.96, but the gain is +0.06 [−0.004, 0.135], so it would not have passed. Leaving out rows where the word already appears in the left context changes little (+0.10 [0.02, 0.16]). Both checks are post hoc, from the saved held-out scores (`posthoc_subsets.py`).
+- **Not tested here:** whether the effect belongs to the word or to any token in that position. That is [P2.1](../p2_1_target_control/README.md).
 - **End is weaker than the baselines.** The reason was not tested. The passages are cut mid-sentence, so the last token may mostly describe its own neighbourhood.
 - **P3: no sign that the model knows more than it answers.** Its own multiple-choice score ranks the main rows about as well (0.93) as the probe on the same prompt (0.94; difference 0.01 [−0.03, 0.04]). On its 27 wrong rows the `mc_target` probe gets 20 right, tfidf also 20, emb 18, and its own score with a new cutoff 12. The rules needed the probe to beat all three.
 
