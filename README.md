@@ -1,0 +1,36 @@
+# Sense anachronism pilot
+
+- Created: 2026-12-24
+- Created by: Tyler
+- Plan: [sense_anachronism_pilot.md](../sense_anachronism_pilot.md). Section numbers below (D1–D6, §5.x) refer to it
+- Environment: same as [exp-tte-pilot](../../exp-tte-pilot/README.md) (rainbow; `/home/weiling0318/envs/tte-pilot/bin/python`, which is `/usr/bin/python3`; model cache `HF_HUB_CACHE=/home/weiling0318/hf-models`, read-only with `HF_HUB_OFFLINE=1`)
+
+**Moving to NCHC?** Start with [HANDOFF.md](HANDOFF.md).
+
+## Status
+
+| Step | What | State |
+|---|---|---|
+| D1–D3 | Every occurrence of the 16 words, with a 64-character window on each side | ✅ 2026-12-24 (`data/scripts/find_occurrences.py`) |
+| D4–D5 | Deduplicate and sample contexts | ✅ 2026-12-24 (`data/scripts/sample_contexts.py`) |
+| D6 + §5.3 | Pre-modern spot check (300 rows) and 民國 labels (200 rows) | LLM silver labels done 2026-12-28 (`labels/*_silver.tsv`); human labelling not started |
+| P1 | Gloss choice, Qwen2.5-1.5B base, raw and calibrated | pilot on 586 rows done 2026-12-28: G1 fails (see [p1_gloss_choice](p1_gloss_choice/README.md)); full sample not run |
+| Multiple choice | Does the model follow meaning or writing style? | Qwen2.5-1.5B-Instruct run 2026-12-30: **test not valid** under its own rules (pre-modern rows 35% old, needed 70%), so no answer yet; 7B-Instruct not run |
+| P2 | Hidden-state vectors, prototypes, stable-word control | not started |
+| P3 | Link P1 and P2 | not started |
+
+## Folders
+
+| Folder | What |
+|---|---|
+| [data/](data/README.md) | Word list, contexts, where they come from, sampling rules, and the style × sense candidates |
+| [labels/](labels/README.md) | Empty sheets for human annotators, LLM silver labels, and notes on the dictionary senses |
+| [p1_gloss_choice/](p1_gloss_choice/README.md) | First experiment: rules, scripts, results (G1 fails, G2 passes) |
+| [mc_test/](mc_test/README.md) | Next experiment: everything needed for NCHC is in this one folder |
+| `external/` | Trimmed copy of the moedict dictionary data |
+
+Known data problems (false hits, misdated rows, OCR) are listed in [data/README.md](data/README.md).
+
+## Ideas
+
+選擇題：給一段對話和古代/現代詞義請他做選擇？

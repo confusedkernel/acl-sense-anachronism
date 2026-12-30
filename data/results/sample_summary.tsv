@@ -1,0 +1,177 @@
+word	group	genre	pool	pool_works	sampled	sampled_works
+經濟	早期	secular	14	11	14	11
+經濟	早期	buddhist	0	0	0	0
+經濟	中期	secular	1235	418	100	76
+經濟	中期	buddhist	34	23	33	23
+經濟	晚期	secular	1944	396	100	73
+經濟	晚期	buddhist	32	15	23	15
+經濟	民國	buddhist	1047	54	100	35
+經濟	民國	quotes_premodern	0			
+經濟	all	dropped_short_window	86			
+經濟	all	dropped_false_hit_rule	0			
+經濟	all	raw_occurrences	4413			
+革命	早期	secular	78	25	65	25
+革命	早期	buddhist	3	1	3	1
+革命	中期	secular	802	232	100	61
+革命	中期	buddhist	34	16	33	16
+革命	晚期	secular	588	198	100	64
+革命	晚期	buddhist	6	5	6	5
+革命	民國	buddhist	875	38	100	37
+革命	民國	quotes_premodern	0			
+革命	all	dropped_short_window	76			
+革命	all	dropped_false_hit_rule	0			
+革命	all	raw_occurrences	2472			
+民主	早期	secular	29	18	29	18
+民主	早期	buddhist	7	4	7	4
+民主	中期	secular	141	82	100	69
+民主	中期	buddhist	48	26	47	26
+民主	晚期	secular	217	115	100	66
+民主	晚期	buddhist	6	5	6	5
+民主	民國	buddhist	376	32	100	29
+民主	民國	quotes_premodern	0			
+民主	all	dropped_short_window	51			
+民主	all	dropped_false_hit_rule	0			
+民主	all	raw_occurrences	846			
+自由	早期	secular	21	11	21	11
+自由	早期	buddhist	144	58	100	51
+自由	中期	secular	1130	415	100	82
+自由	中期	buddhist	601	159	100	61
+自由	晚期	secular	1134	310	100	67
+自由	晚期	buddhist	368	94	100	47
+自由	民國	buddhist	1932	72	100	39
+自由	民國	quotes_premodern	3			
+自由	all	dropped_short_window	152			
+自由	all	dropped_false_hit_rule	0			
+自由	all	raw_occurrences	5541			
+文化	早期	secular	11	8	11	8
+文化	早期	buddhist	0	0	0	0
+文化	中期	secular	234	130	100	71
+文化	中期	buddhist	23	22	23	22
+文化	晚期	secular	326	158	100	75
+文化	晚期	buddhist	3	3	3	3
+文化	民國	buddhist	2891	67	100	32
+文化	民國	quotes_premodern	0			
+文化	all	dropped_short_window	399			
+文化	all	dropped_false_hit_rule	397			
+文化	all	raw_occurrences	3543			
+發明	早期	secular	61	33	56	33
+發明	早期	buddhist	23	16	23	16
+發明	中期	secular	2971	534	100	80
+發明	中期	buddhist	1492	251	100	56
+發明	晚期	secular	3392	423	100	77
+發明	晚期	buddhist	2185	176	100	51
+發明	民國	buddhist	478	56	100	41
+發明	民國	quotes_premodern	43			
+發明	all	dropped_short_window	103			
+發明	all	dropped_false_hit_rule	0			
+發明	all	raw_occurrences	11253			
+交通	早期	secular	138	40	99	40
+交通	早期	buddhist	83	36	80	36
+交通	中期	secular	1778	368	100	56
+交通	中期	buddhist	133	67	100	63
+交通	晚期	secular	1571	322	100	64
+交通	晚期	buddhist	18	14	18	14
+交通	民國	buddhist	300	40	100	31
+交通	民國	quotes_premodern	0			
+交通	all	dropped_short_window	74			
+交通	all	dropped_false_hit_rule	0			
+交通	all	raw_occurrences	4166			
+階級	早期	secular	30	9	24	9
+階級	早期	buddhist	20	9	17	9
+階級	中期	secular	435	157	100	60
+階級	中期	buddhist	338	139	100	63
+階級	晚期	secular	383	143	100	68
+階級	晚期	buddhist	206	85	100	59
+階級	民國	buddhist	742	51	100	34
+階級	民國	quotes_premodern	1			
+階級	all	dropped_short_window	43			
+階級	all	dropped_false_hit_rule	0			
+階級	all	raw_occurrences	2229			
+社會	早期	secular	0	0	0	0
+社會	早期	buddhist	1	1	1	1
+社會	中期	secular	13	10	13	10
+社會	中期	buddhist	8	8	8	8
+社會	晚期	secular	34	27	34	27
+社會	晚期	buddhist	1	1	1	1
+社會	民國	buddhist	3849	66	100	40
+社會	民國	quotes_premodern	0			
+社會	all	dropped_short_window	295			
+社會	all	dropped_false_hit_rule	0			
+社會	all	raw_occurrences	3986			
+科學	早期	secular	0	0	0	0
+科學	早期	buddhist	0	0	0	0
+科學	中期	secular	30	26	30	26
+科學	中期	buddhist	3	3	3	3
+科學	晚期	secular	39	28	37	28
+科學	晚期	buddhist	1	1	1	1
+科學	民國	buddhist	2436	52	100	34
+科學	民國	quotes_premodern	0			
+科學	all	dropped_short_window	249			
+科學	all	dropped_false_hit_rule	0			
+科學	all	raw_occurrences	2542			
+父母	早期	secular	1374	109	100	48
+父母	早期	buddhist	4667	318	100	57
+父母	中期	secular	16862	977	100	78
+父母	中期	buddhist	9790	748	100	71
+父母	晚期	secular	22801	663	100	74
+父母	晚期	buddhist	3186	225	100	69
+父母	民國	buddhist	1223	72	100	43
+父母	民國	quotes_premodern	157			
+父母	all	dropped_short_window	449			
+父母	all	dropped_false_hit_rule	0			
+父母	all	raw_occurrences	63099			
+朋友	早期	secular	235	68	100	54
+朋友	早期	buddhist	166	59	100	53
+朋友	中期	secular	5456	667	100	73
+朋友	中期	buddhist	471	179	100	66
+朋友	晚期	secular	4091	458	100	67
+朋友	晚期	buddhist	99	48	85	48
+朋友	民國	buddhist	172	42	100	36
+朋友	民國	quotes_premodern	4			
+朋友	all	dropped_short_window	110			
+朋友	all	dropped_false_hit_rule	0			
+朋友	all	raw_occurrences	11158			
+飲食	早期	secular	722	90	100	43
+飲食	早期	buddhist	3988	329	100	63
+飲食	中期	secular	9373	894	100	84
+飲食	中期	buddhist	6478	745	100	78
+飲食	晚期	secular	17312	608	100	62
+飲食	晚期	buddhist	885	151	100	66
+飲食	民國	buddhist	593	67	100	40
+飲食	民國	quotes_premodern	131			
+飲食	all	dropped_short_window	373			
+飲食	all	dropped_false_hit_rule	0			
+飲食	all	raw_occurrences	41157			
+道路	早期	secular	441	83	100	40
+道路	早期	buddhist	706	112	100	54
+道路	中期	secular	7438	883	100	71
+道路	中期	buddhist	944	330	100	80
+道路	晚期	secular	8346	626	100	65
+道路	晚期	buddhist	250	96	100	56
+道路	民國	buddhist	169	53	100	41
+道路	民國	quotes_premodern	9			
+道路	all	dropped_short_window	196			
+道路	all	dropped_false_hit_rule	0			
+道路	all	raw_occurrences	18983			
+山川	早期	secular	754	103	100	56
+山川	早期	buddhist	66	41	64	41
+山川	中期	secular	12052	1073	100	76
+山川	中期	buddhist	679	208	100	67
+山川	晚期	secular	15639	682	100	77
+山川	晚期	buddhist	319	96	100	53
+山川	民國	buddhist	102	20	49	20
+山川	民國	quotes_premodern	5			
+山川	all	dropped_short_window	427			
+山川	all	dropped_false_hit_rule	0			
+山川	all	raw_occurrences	30759			
+日月	早期	secular	1783	138	100	49
+日月	早期	buddhist	1828	288	100	68
+日月	中期	secular	21299	1234	100	74
+日月	中期	buddhist	5763	737	100	81
+日月	晚期	secular	24877	770	100	74
+日月	晚期	buddhist	2072	206	100	59
+日月	民國	buddhist	415	58	100	39
+日月	民國	quotes_premodern	59			
+日月	all	dropped_short_window	737			
+日月	all	dropped_false_hit_rule	0			
+日月	all	raw_occurrences	60838			

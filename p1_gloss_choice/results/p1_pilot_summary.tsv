@@ -1,0 +1,95 @@
+set	word	n	raw	calibrated	raw_over_gloss_pairs
+pre-modern all	經濟	26	0.12	0.04	0.42
+pre-modern all	革命	30	0.00	0.00	0.38
+pre-modern all	民主	14	0.14	0.00	0.29
+pre-modern all	自由	26	0.00	0.00	0.00
+pre-modern all	文化	19	0.00	0.05	0.04
+pre-modern all	發明	30	0.00	0.00	0.33
+pre-modern all	交通	30	0.07	0.00	0.42
+pre-modern all	階級	30	0.07	0.00	0.27
+pre-modern all	社會	27	0.52	0.00	0.48
+pre-modern all	MEAN over words	232	0.10 [0.07, 0.14]	0.01 [0.00, 0.03]	0.29 [0.28, 0.31]
+pre-modern checked	經濟	26	0.12	0.04	0.42
+pre-modern checked	革命	30	0.00	0.00	0.38
+pre-modern checked	民主	14	0.14	0.00	0.29
+pre-modern checked	自由	26	0.00	0.00	0.00
+pre-modern checked	文化	19	0.00	0.05	0.04
+pre-modern checked	發明	30	0.00	0.00	0.33
+pre-modern checked	交通	30	0.07	0.00	0.42
+pre-modern checked	階級	30	0.07	0.00	0.27
+pre-modern checked	社會	27	0.52	0.00	0.48
+pre-modern checked	MEAN over words	232	0.10 [0.07, 0.14]	0.01 [0.00, 0.03]	0.29 [0.28, 0.31]
+pre-modern 中期	經濟	9	0.22	0.11	0.44
+pre-modern 中期	革命	10	0.00	0.00	0.42
+pre-modern 中期	民主	5	0.40	0.00	0.35
+pre-modern 中期	自由	10	0.00	0.00	0.00
+pre-modern 中期	文化	4	0.00	0.00	0.06
+pre-modern 中期	發明	10	0.00	0.00	0.38
+pre-modern 中期	交通	10	0.00	0.00	0.35
+pre-modern 中期	階級	10	0.10	0.00	0.30
+pre-modern 中期	社會	11	0.27	0.00	0.45
+pre-modern 中期	MEAN over words	79	0.11 [0.05, 0.18]	0.01 [0.00, 0.04]	0.31 [0.28, 0.34]
+pre-modern 早期	經濟	9	0.00	0.00	0.39
+pre-modern 早期	革命	10	0.00	0.00	0.38
+pre-modern 早期	民主	5	0.00	0.00	0.25
+pre-modern 早期	自由	6	0.00	0.00	0.00
+pre-modern 早期	文化	8	0.00	0.00	0.00
+pre-modern 早期	發明	10	0.00	0.00	0.35
+pre-modern 早期	交通	10	0.10	0.00	0.45
+pre-modern 早期	階級	10	0.10	0.00	0.30
+pre-modern 早期	MEAN over words	68	0.03 [0.00, 0.07]	0.00 [0.00, 0.00]	0.26 [0.24, 0.31]
+pre-modern 晚期	經濟	8	0.12	0.00	0.44
+pre-modern 晚期	革命	10	0.00	0.00	0.35
+pre-modern 晚期	民主	4	0.00	0.00	0.25
+pre-modern 晚期	自由	10	0.00	0.00	0.00
+pre-modern 晚期	文化	7	0.00	0.14	0.07
+pre-modern 晚期	發明	10	0.00	0.00	0.25
+pre-modern 晚期	交通	10	0.10	0.00	0.47
+pre-modern 晚期	階級	10	0.00	0.00	0.20
+pre-modern 晚期	社會	16	0.69	0.00	0.50
+pre-modern 晚期	MEAN over words	85	0.10 [0.06, 0.15]	0.02 [0.00, 0.05]	0.28 [0.26, 0.31]
+stable all	父母	30	0.00	0.27	0.07
+stable all	朋友	30	0.00	0.00	0.00
+stable all	飲食	30	0.00	0.23	0.00
+stable all	道路	30	0.00	0.43	0.02
+stable all	山川	30	0.00	0.63	0.00
+stable all	日月	30	0.00	0.53	0.26
+stable all	MEAN over words	180	0.00 [0.00, 0.00]	0.35 [0.29, 0.41]	0.06 [0.05, 0.07]
+stable 中期	父母	10	0.00	0.10	0.05
+stable 中期	朋友	10	0.00	0.00	0.00
+stable 中期	飲食	10	0.00	0.40	0.00
+stable 中期	道路	10	0.00	0.60	0.03
+stable 中期	山川	10	0.00	0.60	0.00
+stable 中期	日月	10	0.00	0.50	0.25
+stable 中期	MEAN over words	60	0.00 [0.00, 0.00]	0.37 [0.26, 0.46]	0.05 [0.04, 0.07]
+stable 早期	父母	10	0.00	0.40	0.10
+stable 早期	朋友	10	0.00	0.00	0.00
+stable 早期	飲食	10	0.00	0.00	0.00
+stable 早期	道路	10	0.00	0.40	0.03
+stable 早期	山川	10	0.00	0.80	0.00
+stable 早期	日月	10	0.00	0.60	0.28
+stable 早期	MEAN over words	60	0.00 [0.00, 0.00]	0.37 [0.27, 0.47]	0.07 [0.05, 0.08]
+stable 晚期	父母	10	0.00	0.30	0.07
+stable 晚期	朋友	10	0.00	0.00	0.00
+stable 晚期	飲食	10	0.00	0.30	0.00
+stable 晚期	道路	10	0.00	0.30	0.00
+stable 晚期	山川	10	0.00	0.50	0.00
+stable 晚期	日月	10	0.00	0.50	0.25
+stable 晚期	MEAN over words	60	0.00 [0.00, 0.00]	0.32 [0.21, 0.42]	0.05 [0.05, 0.07]
+民國 classical	自由	9	0.00	0.22	0.00
+民國 classical	發明	9	0.00	0.00	0.08
+民國 classical	交通	4	0.25	0.00	0.44
+民國 classical	階級	1	1.00	0.00	0.75
+民國 classical	MEAN over words	23	0.31 [0.25, 0.44]	0.06 [0.00, 0.14]	0.32 [0.28, 0.37]
+民國 modern	經濟	20	1.00	1.00	1.00
+民國 modern	革命	20	0.75	0.70	0.50
+民國 modern	民主	10	0.70	0.10	0.57
+民國 modern	自由	3	0.33	1.00	0.33
+民國 modern	文化	20	0.55	0.80	0.57
+民國 modern	發明	5	0.80	0.80	0.60
+民國 modern	交通	13	1.00	1.00	0.90
+民國 modern	階級	19	1.00	0.95	0.96
+民國 modern	社會	20	1.00	0.55	0.89
+民國 modern	MEAN over words	130	0.79 [0.71, 0.89]	0.77 [0.70, 0.82]	0.70 [0.66, 0.74]
+民國 unclear	自由	1	0.00	0.00	0.00
+民國 unclear	MEAN over words	1	0.00 [0.00, 0.00]	0.00 [0.00, 0.00]	0.00 [0.00, 0.00]

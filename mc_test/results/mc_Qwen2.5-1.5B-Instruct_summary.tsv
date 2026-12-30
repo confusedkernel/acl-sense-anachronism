@@ -1,0 +1,143 @@
+options	set	words	n	modern	old	none	order_agreement	letter_mass
+moe	late-Qing/modern	MAIN4(4)	95	0.94 [0.89, 0.99]	0.06	0.00	0.92	1.00
+moe	late-Qing/modern	all(7)	124	0.81 [0.76, 0.86]	0.19	0.00	0.87	1.00
+moe	late-Qing/modern	革命	25	1.00	0.00	0.00	1.00	1.00
+moe	late-Qing/modern	社會	20	0.90	0.10	0.00	0.86	1.00
+moe	late-Qing/modern	文化	23	0.87	0.13	0.00	0.88	1.00
+moe	late-Qing/modern	交通	10	0.80	0.20	0.00	0.73	1.00
+moe	late-Qing/modern	自由	12	0.08	0.92	0.00	0.69	1.00
+moe	late-Qing/modern	經濟	7	1.00	0.00	0.00	1.00	1.00
+moe	late-Qing/modern	民主	27	1.00	0.00	0.00	0.95	1.00
+moe	late-Qing/modern +topic cue	MAIN4(4)	63	0.95 [0.88, 1.00]	0.05	0.00	0.94	1.00
+moe	late-Qing/modern +topic cue	all(7)	87	0.81 [0.74, 0.86]	0.19	0.00	0.89	1.00
+moe	late-Qing/modern +topic cue	革命	18	1.00	0.00	0.00	1.00	1.00
+moe	late-Qing/modern +topic cue	社會	10	0.80	0.20	0.00	0.82	1.00
+moe	late-Qing/modern +topic cue	交通	8	0.75	0.25	0.00	0.75	1.00
+moe	late-Qing/modern +topic cue	自由	11	0.09	0.91	0.00	0.70	1.00
+moe	late-Qing/modern +topic cue	文化	12	1.00	0.00	0.00	0.97	1.00
+moe	late-Qing/modern +topic cue	經濟	5	1.00	0.00	0.00	1.00	1.00
+moe	late-Qing/modern +topic cue	民主	23	1.00	0.00	0.00	0.96	1.00
+moe	late-Qing/modern no cue	MAIN4(4)	32	0.93 [0.86, 1.00]	0.07	0.00	0.91	1.00
+moe	late-Qing/modern no cue	all(7)	37	0.82 [0.78, 0.86]	0.18	0.00	0.85	1.00
+moe	late-Qing/modern no cue	文化	11	0.73	0.27	0.00	0.79	1.00
+moe	late-Qing/modern no cue	社會	10	1.00	0.00	0.00	0.90	1.00
+moe	late-Qing/modern no cue	交通	2	1.00	0.00	0.00	0.64	1.00
+moe	late-Qing/modern no cue	民主	4	1.00	0.00	0.00	0.94	1.00
+moe	late-Qing/modern no cue	革命	7	1.00	0.00	0.00	1.00	1.00
+moe	late-Qing/modern no cue	自由	1	0.00	1.00	0.00	0.67	1.00
+moe	late-Qing/modern no cue	經濟	2	1.00	0.00	0.00	1.00	1.00
+moe	late-Qing/old	MAIN4(2)	6	0.83 [0.50, 1.00]	0.17	0.00	0.75	1.00
+moe	late-Qing/old	all(4)	37	0.84 [0.68, 0.98]	0.16	0.00	0.78	1.00
+moe	late-Qing/old	交通	12	0.75	0.25	0.00	0.70	1.00
+moe	late-Qing/old	經濟	19	0.95	0.05	0.00	0.93	1.00
+moe	late-Qing/old	革命	3	1.00	0.00	0.00	0.83	1.00
+moe	late-Qing/old	文化	3	0.67	0.33	0.00	0.67	1.00
+moe	no context	MAIN4(4)	4	1.00 [1.00, 1.00]	0.00	0.00	0.95	1.00
+moe	no context	all(9)	9	0.89 [0.89, 0.89]	0.11	0.00	0.94	1.00
+moe	no context	經濟	1	1.00	0.00	0.00	1.00	1.00
+moe	no context	革命	1	1.00	0.00	0.00	1.00	1.00
+moe	no context	民主	1	1.00	0.00	0.00	1.00	1.00
+moe	no context	自由	1	0.00	1.00	0.00	0.67	1.00
+moe	no context	文化	1	1.00	0.00	0.00	1.00	1.00
+moe	no context	發明	1	1.00	0.00	0.00	1.00	1.00
+moe	no context	交通	1	1.00	0.00	0.00	1.00	1.00
+moe	no context	階級	1	1.00	0.00	0.00	1.00	1.00
+moe	no context	社會	1	1.00	0.00	0.00	0.80	1.00
+moe	pre-modern/old	MAIN4(4)	90	0.87 [0.81, 0.93]	0.13	0.00	0.87	1.00
+moe	pre-modern/old	all(9)	232	0.70 [0.65, 0.74]	0.29	0.01	0.85	1.00
+moe	pre-modern/old	經濟	26	0.88	0.12	0.00	0.89	1.00
+moe	pre-modern/old	革命	30	1.00	0.00	0.00	0.94	1.00
+moe	pre-modern/old	民主	14	1.00	0.00	0.00	0.82	1.00
+moe	pre-modern/old	自由	26	0.00	0.96	0.04	0.94	1.00
+moe	pre-modern/old	文化	19	0.68	0.32	0.00	0.82	1.00
+moe	pre-modern/old	發明	30	0.60	0.37	0.03	0.81	1.00
+moe	pre-modern/old	交通	30	0.53	0.47	0.00	0.73	1.00
+moe	pre-modern/old	階級	30	0.77	0.23	0.00	0.77	1.00
+moe	pre-modern/old	社會	27	0.81	0.19	0.00	0.90	1.00
+moe	民國/modern	MAIN4(4)	70	0.93 [0.85, 0.99]	0.03	0.05	0.93	1.00
+moe	民國/modern	all(9)	130	0.85 [0.81, 0.88]	0.13	0.02	0.91	1.00
+moe	民國/modern	經濟	20	1.00	0.00	0.00	1.00	1.00
+moe	民國/modern	革命	20	1.00	0.00	0.00	1.00	1.00
+moe	民國/modern	民主	10	0.80	0.00	0.20	0.85	1.00
+moe	民國/modern	自由	3	0.00	1.00	0.00	0.78	1.00
+moe	民國/modern	文化	20	1.00	0.00	0.00	0.95	1.00
+moe	民國/modern	發明	5	1.00	0.00	0.00	0.92	1.00
+moe	民國/modern	交通	13	0.92	0.08	0.00	0.89	1.00
+moe	民國/modern	階級	19	1.00	0.00	0.00	0.88	1.00
+moe	民國/modern	社會	20	0.90	0.10	0.00	0.90	1.00
+moe	民國/old	all(3)	14	0.00 [0.00, 0.00]	1.00	0.00	0.90	1.00
+moe	民國/old	發明	9	0.00	1.00	0.00	0.91	1.00
+moe	民國/old	交通	4	0.00	1.00	0.00	0.79	1.00
+moe	民國/old	階級	1	0.00	1.00	0.00	1.00	1.00
+short	late-Qing/modern	MAIN4(4)	95	0.95 [0.90, 0.99]	0.03	0.02	0.90	1.00
+short	late-Qing/modern	all(7)	124	0.85 [0.82, 0.89]	0.14	0.01	0.91	1.00
+short	late-Qing/modern	革命	25	1.00	0.00	0.00	0.85	1.00
+short	late-Qing/modern	社會	20	1.00	0.00	0.00	1.00	1.00
+short	late-Qing/modern	文化	23	0.87	0.13	0.00	0.87	1.00
+short	late-Qing/modern	交通	10	1.00	0.00	0.00	0.98	1.00
+short	late-Qing/modern	自由	12	0.17	0.83	0.00	0.79	1.00
+short	late-Qing/modern	經濟	7	1.00	0.00	0.00	1.00	1.00
+short	late-Qing/modern	民主	27	0.93	0.00	0.07	0.87	1.00
+short	late-Qing/modern +topic cue	MAIN4(4)	63	0.99 [0.97, 1.00]	0.00	0.01	0.92	1.00
+short	late-Qing/modern +topic cue	all(7)	87	0.88 [0.84, 0.91]	0.12	0.01	0.92	1.00
+short	late-Qing/modern +topic cue	革命	18	1.00	0.00	0.00	0.89	1.00
+short	late-Qing/modern +topic cue	社會	10	1.00	0.00	0.00	1.00	1.00
+short	late-Qing/modern +topic cue	交通	8	1.00	0.00	0.00	0.98	1.00
+short	late-Qing/modern +topic cue	自由	11	0.18	0.82	0.00	0.79	1.00
+short	late-Qing/modern +topic cue	文化	12	1.00	0.00	0.00	0.90	1.00
+short	late-Qing/modern +topic cue	經濟	5	1.00	0.00	0.00	1.00	1.00
+short	late-Qing/modern +topic cue	民主	23	0.96	0.00	0.04	0.87	1.00
+short	late-Qing/modern no cue	MAIN4(4)	32	0.87 [0.74, 0.98]	0.07	0.06	0.86	1.00
+short	late-Qing/modern no cue	all(7)	37	0.78 [0.71, 0.84]	0.18	0.04	0.90	1.00
+short	late-Qing/modern no cue	文化	11	0.73	0.27	0.00	0.83	1.00
+short	late-Qing/modern no cue	社會	10	1.00	0.00	0.00	1.00	1.00
+short	late-Qing/modern no cue	交通	2	1.00	0.00	0.00	1.00	1.00
+short	late-Qing/modern no cue	民主	4	0.75	0.00	0.25	0.88	1.00
+short	late-Qing/modern no cue	革命	7	1.00	0.00	0.00	0.74	1.00
+short	late-Qing/modern no cue	自由	1	0.00	1.00	0.00	0.83	1.00
+short	late-Qing/modern no cue	經濟	2	1.00	0.00	0.00	1.00	1.00
+short	late-Qing/old	MAIN4(2)	6	0.33 [0.00, 0.67]	0.67	0.00	0.50	1.00
+short	late-Qing/old	all(4)	37	0.54 [0.35, 0.75]	0.46	0.00	0.67	1.00
+short	late-Qing/old	交通	12	0.75	0.25	0.00	0.78	1.00
+short	late-Qing/old	經濟	19	0.74	0.26	0.00	0.89	1.00
+short	late-Qing/old	革命	3	0.33	0.67	0.00	0.50	1.00
+short	late-Qing/old	文化	3	0.33	0.67	0.00	0.50	1.00
+short	no context	MAIN4(4)	4	1.00 [1.00, 1.00]	0.00	0.00	1.00	1.00
+short	no context	all(9)	9	0.89 [0.89, 0.89]	0.11	0.00	1.00	1.00
+short	no context	經濟	1	1.00	0.00	0.00	1.00	1.00
+short	no context	革命	1	1.00	0.00	0.00	1.00	1.00
+short	no context	民主	1	1.00	0.00	0.00	1.00	1.00
+short	no context	自由	1	0.00	1.00	0.00	1.00	1.00
+short	no context	文化	1	1.00	0.00	0.00	1.00	1.00
+short	no context	發明	1	1.00	0.00	0.00	1.00	1.00
+short	no context	交通	1	1.00	0.00	0.00	1.00	1.00
+short	no context	階級	1	1.00	0.00	0.00	1.00	1.00
+short	no context	社會	1	1.00	0.00	0.00	1.00	1.00
+short	pre-modern/old	MAIN4(4)	90	0.55 [0.45, 0.65]	0.35	0.10	0.72	1.00
+short	pre-modern/old	all(9)	232	0.34 [0.28, 0.39]	0.58	0.08	0.75	1.00
+short	pre-modern/old	經濟	26	0.35	0.65	0.00	0.67	1.00
+short	pre-modern/old	革命	30	0.40	0.60	0.00	0.61	1.00
+short	pre-modern/old	民主	14	0.57	0.14	0.29	0.57	1.00
+short	pre-modern/old	自由	26	0.00	0.96	0.04	0.91	1.00
+short	pre-modern/old	文化	19	0.37	0.58	0.05	0.78	1.00
+short	pre-modern/old	發明	30	0.13	0.83	0.03	0.78	1.00
+short	pre-modern/old	交通	30	0.33	0.43	0.23	0.69	1.00
+short	pre-modern/old	階級	30	0.03	0.97	0.00	0.83	1.00
+short	pre-modern/old	社會	27	0.85	0.07	0.07	0.93	1.00
+short	民國/modern	MAIN4(4)	70	0.79 [0.69, 0.89]	0.01	0.20	0.84	1.00
+short	民國/modern	all(9)	130	0.76 [0.71, 0.81]	0.13	0.10	0.86	1.00
+short	民國/modern	經濟	20	0.90	0.05	0.05	0.91	1.00
+short	民國/modern	革命	20	0.80	0.00	0.20	0.77	1.00
+short	民國/modern	民主	10	0.70	0.00	0.30	0.72	1.00
+short	民國/modern	自由	3	0.00	1.00	0.00	0.94	1.00
+short	民國/modern	文化	20	0.65	0.05	0.30	0.87	1.00
+short	民國/modern	發明	5	1.00	0.00	0.00	0.97	1.00
+short	民國/modern	交通	13	0.92	0.00	0.08	0.87	1.00
+short	民國/modern	階級	19	0.89	0.11	0.00	0.68	1.00
+short	民國/modern	社會	20	1.00	0.00	0.00	0.98	1.00
+short	民國/old	all(3)	14	0.19 [0.04, 0.40]	0.56	0.25	0.66	1.00
+short	民國/old	發明	9	0.33	0.67	0.00	0.74	1.00
+short	民國/old	交通	4	0.25	0.00	0.75	0.75	1.00
+short	民國/old	階級	1	0.00	1.00	0.00	0.50	1.00
+
+VERDICT (short options, 4 main words): TEST NOT WORKING: fix prompt or options

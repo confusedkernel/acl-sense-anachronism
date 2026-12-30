@@ -1,0 +1,8 @@
+# Can be downloaded again (see external/moedict.tw/SOURCE.txt and labels/README.md)
+external/
+# 50 MB; rebuilt on rainbow by data/scripts/find_occurrences.py
+data/occurrences.tsv.gz
+# Slurm logs, Python cache, models
+*.out
+__pycache__/
+hf-models/
