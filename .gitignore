@@ -8,3 +8,5 @@ __pycache__/
 hf-models/
 # Hidden-state vectors (hundreds of MB; rebuilt by p2_probe/nchc.sh)
 p2_probe/vectors/
+# Hugging Face token on NCHC
+.env

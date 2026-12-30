@@ -1,6 +1,21 @@
 # P2 pilot: is the sense in the hidden states?
 
-**Status 2026-12-30: rules locked, nothing has been run on real passages yet.** Read [RULES.md](RULES.md) first.
+**Status 2026-12-30: run once under the locked [rules](RULES.md). Provisional until the human label check.**
+
+## Results: Qwen2.5-7B-Instruct
+
+| Place | Probe AUROC | Strongest baseline | Gain | Verdict |
+|---|---:|---:|---:|---|
+| **target** (left context only) | 0.96 [0.92, 0.98] | 0.87 (tfidf) | +0.09 [0.02, 0.15] | **Sense decodable beyond surface clues** |
+| end | 0.74 [0.68, 0.81] | 0.88 (tfidf) | −0.14 [−0.21, −0.07] | Undecided |
+
+Mean of 經濟 and 交通, layers 10 to 18. Target per word: 經濟 0.99 (gain +0.11), 交通 0.92 (+0.05); 發明, reported separately, 1.00. Both checks passed (layer 0 exactly 0.50; shuffled labels 0.49 and 0.51).
+
+- **The baselines are strong too.** Vocabulary alone reaches 0.87, so most of the separation is also available from the surrounding words. The gain is modest, and smallest for 交通.
+- **End is weaker than the baselines.** The reason was not tested. The passages are cut mid-sentence, so the last token may mostly describe its own neighbourhood.
+- **P3: no sign that the model knows more than it answers.** Its own multiple-choice score ranks the main rows about as well (0.93) as the probe on the same prompt (0.94; difference 0.01 [−0.03, 0.04]). On its 27 wrong rows the `mc_target` probe gets 20 right, tfidf also 20, emb 18, and its own score with a new cutoff 12. The rules needed the probe to beat all three.
+
+**Post hoc, after seeing the result** (`posthoc_neighbours.py`, changes no verdict): the sense is already decodable after layer 1 (0.91), so we checked whether the characters just before the word explain it. They do not: the last 2 to 16 characters give 0.62 to 0.72, and adding them to the 64-character tfidf gives 0.85.
 
 | File | What |
 |---|---|
@@ -8,6 +23,7 @@
 | `extract.py`, `nchc.sh` | Save hidden states (GPU, NCHC). Never sees the labels |
 | `probe.py` | Train probes and baselines (CPU) |
 | `summary.py` | Apply the rules |
+| `results/` | Summary, held-out scores, label shuffles, post hoc check |
 | `groups.tsv`, `make_groups.py` | Which passages must stay in the same fold |
 | `test_fake.py`, `test_extract.py` | Checks on invented data |
 
