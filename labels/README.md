@@ -23,3 +23,20 @@ Dictionary: 教育部《重編國語辭典修訂本》 via [g0v/moedict.tw](http
 - Its quotations are not dates: 發明-1 (創作前所未有的事物) cites 西遊記.
 - Three 民國 labels were wrong in the first pass and are corrected (自由-Rb049, 發明-Rb006, 交通-Rb002). G2 changes from 76% to **79%** [71, 89] on 130 rows; G1 is unchanged. `../p1_gloss_choice/results/p1_pilot_summary.tsv` is regenerated.
 - All labels are one LLM pass, not human annotation.
+
+## Second pass, by sense (2026-12-30)
+
+`labels_senses_v2_silver.tsv`, 570 rows, for the draft [version 2 test](../mc_test/v2_rules_DRAFT.md). Every distinct late-Qing candidate for 經濟, 交通, 革命, 文化 (327, near-copies merged), plus the pre-modern rows of version 1 for these words, 社會 and 民主 (146), plus the distinct 民國 rows for 發明 in `../data/contexts.tsv` (97: 55 old, 32 modern, 10 unclear or not the word). Labelled with the dictionary sense ids from a 40+40-character window, shuffled, with title, period and earlier label hidden. Same LLM, one pass, **not human annotation**. A person will check a random 20%: see [validation/](validation/README.md).
+
+| Late-Qing rows | Old | Modern | Both, unclear or not the word |
+|---|---:|---:|---:|
+| 經濟 | 83 | 22 | 9 |
+| 交通 | 40 | 32 | 16 |
+| 革命 | 4 | 65 | 2 |
+| 文化 | 0 | 41 | 13 |
+
+- **Consistency with the first pass:** 83 of 94 repeated late-Qing rows (88%) got the same old/modern/other label. One of the 11 changes is a switch between old and modern (LQ021); the rest involve `unclear` or 交通-1. This is the same LLM agreeing with itself, not accuracy.
+- **發明:** 16 of the 20 rows labelled before kept their label group; none switched between old and modern.
+- **社會:** 11 of 27 pre-modern rows are 社會-2 (association), which the version 1 options did not offer. `sense_era` is `both` for this sense and for 交通-1, because they are still in use; in pre-modern rows they are old by date.
+- **False hits found in version 1's pre-modern rows:** 民主-Ls096 and 文化-Ms012 (文化殿, a hall).
+- `ctx_id` starting `LR` = new row; `seen_in_v1` = 1 if the row was in the version 1 test; `passage` = same number for overlapping pre-modern passages.

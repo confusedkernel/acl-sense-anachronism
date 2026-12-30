@@ -15,7 +15,8 @@
 | D4–D5 | Deduplicate and sample contexts | ✅ 2026-12-24 (`data/scripts/sample_contexts.py`) |
 | D6 + §5.3 | Pre-modern spot check (300 rows) and 民國 labels (200 rows) | LLM silver labels done 2026-12-28 (`labels/*_silver.tsv`); human labelling not started |
 | P1 | Gloss choice, Qwen2.5-1.5B base, raw and calibrated | pilot on 586 rows done 2026-12-28: G1 fails (see [p1_gloss_choice](p1_gloss_choice/README.md)); full sample not run |
-| Multiple choice | Does the model follow meaning or writing style? | Qwen2.5-1.5B-Instruct run 2026-12-30: **test not valid** under its own rules (pre-modern rows 35% old, needed 70%), so no answer yet; 7B-Instruct not run |
+| Multiple choice, v1 | Does the model follow meaning or writing style? | Qwen2.5-1.5B and 7B-Instruct run 2026-12-30: **test not valid** under its own rules (pre-modern rows 35% and 48% old, needed 70%) |
+| Multiple choice, v2 | Same period and style, different meaning | rows labelled 2026-12-30 (`labels/labels_senses_v2_silver.tsv`); 20% human check [ready to send](labels/validation/README.md), not started; [rules drafted](mc_test/v2_rules_DRAFT.md), not agreed, not run |
 | P2 | Hidden-state vectors, prototypes, stable-word control | not started |
 | P3 | Link P1 and P2 | not started |
 
