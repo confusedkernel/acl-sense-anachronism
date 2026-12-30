@@ -9,5 +9,6 @@ hf-models/
 # Hidden-state vectors (hundreds of MB; rebuilt by p2_probe/nchc.sh)
 p2_probe/vectors/
 p2_1_target_control/vectors/
+p2_3_cross_word/vectors/
 # Hugging Face token on NCHC
 .env
