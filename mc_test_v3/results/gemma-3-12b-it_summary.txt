@@ -1,0 +1,27 @@
+HEADLINE: capped rows
+rows	n modern/old	% modern on modern rows	% modern on old rows	gap [95%]
+選舉 + 物理	58/64 + 23/43	55	0	55 [41, 68]
+  選舉	58/64	41	0	41 [25, 58]
+  物理	23/43	70	0	70 [46, 88]
+
+order agreement 0.89 (needs .70)   letter mass 1.000 (needs .90)
+RESULT: USES MORE THAN PERIOD AND STYLE   (PROVISIONAL until the human label check)
+
+REPORTED ONLY
+rows	n modern/old	% modern on modern rows	% modern on old rows	gap [95%]
+影響	13/29	100	93	7 [0, 18]
+生產	14/14	93	14	79 [52, 100]
+選舉, all rows, no cap	142/78	44	0	44 [27, 58]
+物理, all rows, no cap	25/51	64	0	64 [42, 82]
+影響, all rows, no cap	13/29	100	93	7 [0, 18]
+生產, all rows, no cap	15/14	87	14	72 [40, 100]
+
+word	rows	n	% modern	% old	% none	no context
+選舉	modern	58	41	55	3	modern
+選舉	old	64	0	98	2	modern
+物理	modern	23	70	30	0	old
+物理	old	43	0	100	0	old
+影響	modern	13	100	0	0	modern
+影響	old	29	93	7	0	modern
+生產	modern	14	93	7	0	modern
+生產	old	14	14	71	14	modern
