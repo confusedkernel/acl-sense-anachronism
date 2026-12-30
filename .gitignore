@@ -6,3 +6,5 @@ data/occurrences.tsv.gz
 *.out
 __pycache__/
 hf-models/
+# Hidden-state vectors (hundreds of MB; rebuilt by p2_probe/nchc.sh)
+p2_probe/vectors/

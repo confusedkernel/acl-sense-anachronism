@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>詞義標註</title>
+<style>
+:root{--bg:#f6f4ef;--card:#fff;--ink:#22252a;--mute:#6b6f76;--line:#dcd8cf;--acc:#1f5f8b;--soft:#e6eff5;--mark:#ffe08a}
+@media(prefers-color-scheme:dark){:root{--bg:#191b1e;--card:#23262a;--ink:#e9e7e2;--mute:#a0a4aa;--line:#3a3e44;--acc:#7dbbe3;--soft:#27394a;--mark:#7a5c00}}
+*{box-sizing:border-box}[hidden]{display:none!important}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif}
+main,header{max-width:860px;margin:auto;padding:0 20px}header{display:flex;gap:10px;align-items:center;flex-wrap:wrap;padding-top:16px}
+h1{font-size:18px;margin:0 auto 0 0}button{font:inherit;color:inherit;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:6px 14px;cursor:pointer}
+button:hover{border-color:var(--acc)}button:focus-visible,textarea:focus-visible{outline:2px solid var(--acc);outline-offset:2px}button:disabled{opacity:.4;cursor:default}
+.pri{background:var(--acc);border-color:var(--acc);color:var(--bg)}#bar{height:6px;background:var(--line);border-radius:3px;margin:14px 0 6px;overflow:hidden}#bar i{display:block;height:100%;background:var(--acc)}
+.row{display:flex;justify-content:space-between;gap:12px;align-items:center;flex-wrap:wrap;color:var(--mute);font-size:14px}
+#text{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:22px 26px;margin:12px 0;font:24px/2 "Noto Serif TC","Songti TC","PMingLiU",serif;overflow-wrap:anywhere}
+#text mark{background:var(--mark);color:inherit;padding:2px 5px;border-radius:4px;font-weight:700}
+.opt{display:flex;gap:14px;width:100%;text-align:left;margin:8px 0;padding:11px 14px}.opt b{flex:0 0 34px;text-align:center;border:1px solid var(--line);border-radius:6px;height:28px;line-height:26px;font-size:14px}
+.opt[aria-checked=true]{background:var(--soft);border-color:var(--acc);box-shadow:inset 0 0 0 1px var(--acc)}
+textarea{width:100%;font:inherit;color:inherit;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:8px 12px;margin-top:4px;resize:vertical}
+#grid{display:flex;flex-wrap:wrap;gap:5px;margin:6px 0 20px}#grid button{width:42px;padding:3px 0;font-size:13px}#grid .done{background:var(--soft);border-color:var(--acc)}#grid .cur{outline:2px solid var(--acc)}
+#grid h2{flex-basis:100%;font-size:14px;margin:8px 0 0;color:var(--mute)}dialog{max-width:660px;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:12px;padding:22px 28px}dialog::backdrop{background:#0008}
+footer{color:var(--mute);font-size:13px;border-top:1px solid var(--line);padding:12px 0 30px}.warn{background:var(--mark);padding:8px 14px;border-radius:8px;margin:12px 0}
+</style></head><body>
+<header><h1>詞義標註</h1><button id="help">說明</button><button id="load">載入進度</button><button id="save" class="pri">下載答案</button><input type="file" id="file" accept=".csv" hidden></header>
+<main><div id="nostore" class="warn" hidden>這個瀏覽器無法自動儲存。關閉頁面前，請務必按「下載答案」。</div>
+<div id="bar"><i></i></div><div class="row"><span id="count"></span><span id="saved" role="status"></span></div>
+<div id="text"></div><div id="opts" role="radiogroup" aria-label="詞義"></div>
+<label>備註（可不填）<textarea id="note" rows="2"></textarea></label>
+<div class="row" style="margin:12px 0 18px"><span><button id="prev">← 上一段</button> <button id="next">下一段 →</button> <button id="todo">下一個未答</button></span><label><input type="checkbox" id="auto" checked> 選完自動跳到下一段</label></div>
+<details><summary>全部段落</summary><div id="grid"></div></details>
+<footer>代碼為數字者，釋義引自教育部《重編國語辭典修訂本》（CC BY-ND 3.0 TW）。P 開頭者為本計畫自訂。<br>答案只存在這台電腦的瀏覽器裡，不會上傳。</footer></main>
+<dialog id="dlg"><h2 style="margin-top:0">標註說明</h2><ul>
+<li>閱讀每一段原文（共 <span id="total"></span> 段），判斷<mark style="background:var(--mark);color:inherit">標色的詞</mark>在文中是哪一個意思，選最接近的一個。</li>
+<li><b>0</b>：標色的字在這裡不是一個詞（例如「自由此門出」中的「自由」是「自／由」，或年號「文化四年」）。</li>
+<li><b>?</b>：讀完仍無法判斷。請不要勉強猜測，可在備註說明原因。</li>
+<li>請只根據原文判斷。不必查出處，也請不要使用 AI 工具。</li>
+<li>原文已去除標點，部分段落有 OCR 錯字。錯字不影響判斷時請照常作答。</li>
+<li>請獨立完成，不要與其他標註者討論。</li></ul>
+<p>答案會自動存在這個瀏覽器，可以分次完成。請一直使用同一台電腦和同一個瀏覽器；要換電腦時，先按「下載答案」，再到新電腦按「載入進度」。<b>全部完成後，按「下載答案」，把 CSV 檔寄回。</b></p>
+<p>快捷鍵：數字鍵選代碼，Q、W 選 P1、P2，/ 選「?」，← → 換段。再選一次同一個代碼可取消。</p>
+<button id="close" class="pri">開始</button></dialog>
+<script id="data" type="application/json">__DATA__</script>
+<script>
+const D=JSON.parse(document.getElementById('data').textContent),$=i=>document.getElementById(i),KEY='sense-anno-'+D.id;
+let S={a:{},n:{},i:0},ok=true,timer;
+try{const s=JSON.parse(localStorage.getItem(KEY));if(s)S=s;localStorage.setItem(KEY,JSON.stringify(S))}catch(e){ok=false;$('nostore').hidden=false}
+const store=()=>{if(ok)try{localStorage.setItem(KEY,JSON.stringify(S));$('saved').textContent='已自動儲存'}catch(e){ok=false;$('nostore').hidden=false}};
+const senses=w=>[...D.senses[w],['0','不是一個詞'],['?','無法判斷']];
+const done=()=>D.rows.filter(r=>S.a[r.no]).length;
+function show(){clearTimeout(timer);const r=D.rows[S.i],t=$('text');t.textContent='';const m=document.createElement('mark');m.textContent=r.w;t.append('…'+r.l,m,r.r+'…');
+ const o=$('opts');o.textContent='';for(const [c,d] of senses(r.w)){const b=document.createElement('button'),k=document.createElement('b'),s=document.createElement('span');b.className='opt';b.dataset.c=c;b.setAttribute('role','radio');k.textContent=c;s.textContent=d;b.append(k,s);b.onclick=()=>pick(c);o.append(b)}
+ $('note').value=S.n[r.no]||'';$('prev').disabled=!S.i;$('next').disabled=S.i==D.rows.length-1;state()}
+function state(){const r=D.rows[S.i],n=done();for(const b of $('opts').children)b.setAttribute('aria-checked',S.a[r.no]===b.dataset.c);
+ $('count').textContent=`${r.no}　第 ${S.i+1} / ${D.rows.length} 段　已答 ${n} 段`;$('bar').firstChild.style.width=100*n/D.rows.length+'%';$('todo').disabled=n==D.rows.length;
+ [...$('grid').querySelectorAll('button')].forEach((b,i)=>{b.className=(S.a[D.rows[i].no]?'done ':'')+(i==S.i?'cur':'')})}
+function go(i){if(i<0||i>=D.rows.length)return;S.i=i;store();show()}
+function pick(c){const r=D.rows[S.i];if(S.a[r.no]===c)delete S.a[r.no];else S.a[r.no]=c;store();state();clearTimeout(timer);
+ if(S.a[r.no]&&$('auto').checked&&S.i<D.rows.length-1)timer=setTimeout(()=>go(S.i+1),350)}
+function csv(){const q=s=>/[",\r\n]/.test(s)?'"'+s.replace(/"/g,'""')+'"':s;return'\ufeff編號,詞,原文,答案,備註\r\n'+D.rows.map(r=>[r.no,r.w,`${r.l}【${r.w}】${r.r}`,S.a[r.no]||'',S.n[r.no]||''].map(q).join(',')).join('\r\n')+'\r\n'}
+function parse(t){t=t.replace(/^\ufeff/,'');const R=[];let r=[],f='',q=false;for(let i=0;i<t.length;i++){const c=t[i];if(q){if(c=='"'){if(t[i+1]=='"'){f+='"';i++}else q=false}else f+=c}else if(c=='"')q=true;else if(c==','){r.push(f);f=''}else if(c=='\n'){r.push(f);R.push(r);r=[];f=''}else if(c!='\r')f+=c}if(f||r.length){r.push(f);R.push(r)}return R}
+function restore(t){const R=parse(t),h=R.shift()||[],[a,b,c,x]=['編號','答案','備註','原文'].map(k=>h.indexOf(k)),by=Object.fromEntries(D.rows.map(r=>[r.no,r])),A={},N={};if(a<0||b<0||x<0)return'這不是標註答案檔。';
+ for(const r of R){if(r.length<2)continue;const d=by[r[a]];if(!d||r[x]!==`${d.l}【${d.w}】${d.r}`)return'這個檔案屬於另一份標註表，沒有載入。';const v=(r[b]||'').trim().toUpperCase().replace('？','?');if(v&&!senses(d.w).some(s=>s[0]==v))return`${r[a]} 的答案「${v}」不是有效代碼，沒有載入。`;if(v)A[r[a]]=v;if(c>=0&&r[c])N[r[a]]=r[c]}
+ S.a=A;S.n=N;store();show();return''}
+$('prev').onclick=()=>go(S.i-1);$('next').onclick=()=>go(S.i+1);$('todo').onclick=()=>{for(let k=1;k<=D.rows.length;k++){const i=(S.i+k)%D.rows.length;if(!S.a[D.rows[i].no])return go(i)}};
+$('note').oninput=e=>{const n=D.rows[S.i].no;if(e.target.value)S.n[n]=e.target.value;else delete S.n[n];store()};$('note').onfocus=()=>clearTimeout(timer);
+$('save').onclick=()=>{const m=D.rows.length-done();if(m&&!confirm(`還有 ${m} 段沒有作答。仍要下載目前的進度嗎？`))return;const u=URL.createObjectURL(new Blob([csv()],{type:'text/csv;charset=utf-8'})),a=document.createElement('a');a.href=u;a.download=m?'validation_sheet_未完成.csv':'validation_sheet.csv';a.click();setTimeout(()=>URL.revokeObjectURL(u),5000)};
+$('load').onclick=()=>$('file').click();$('file').onchange=async e=>{const f=e.target.files[0];e.target.value='';if(!f||(done()&&!confirm('載入後會取代目前的答案。要繼續嗎？')))return;const m=restore(await f.text());if(m)alert(m)};
+$('help').onclick=()=>$('dlg').showModal();$('close').onclick=()=>$('dlg').close();
+document.addEventListener('keydown',e=>{if($('dlg').open||e.ctrlKey||e.metaKey||e.altKey||e.repeat||e.target.tagName=='TEXTAREA')return;
+ const m=e.code.match(/^(?:Digit|Numpad)(\d)$/);let c=m?m[1]:{KeyQ:'P1',KeyW:'P2',Slash:'?'}[e.code];
+ if(e.code=='ArrowLeft'||e.code=='ArrowRight'){e.preventDefault();return go(S.i+(e.code=='ArrowLeft'?-1:1))}
+ if(c&&senses(D.rows[S.i].w).some(s=>s[0]==c)){e.preventDefault();pick(c)}});
+$('total').textContent=D.rows.length;let w='';D.rows.forEach((r,i)=>{if(r.w!=w){w=r.w;const h=document.createElement('h2');h.textContent=w;$('grid').append(h)}const b=document.createElement('button');b.textContent=i+1;b.onclick=()=>go(i);$('grid').append(b)});
+if(!(S.i>=0&&S.i<D.rows.length))S.i=0;show();if(!done())$('dlg').showModal();
+</script></body></html>
