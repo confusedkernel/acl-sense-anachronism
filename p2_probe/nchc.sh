@@ -13,6 +13,7 @@
 # Submit from this folder: sbatch nchc.sh     Only extracts vectors (about 360 MB, not for git). Probes run on CPU afterwards.
 set -e
 source /work/tyleryeh47/venvs/t2/bin/activate
+set -a; source "${SLURM_SUBMIT_DIR:-.}/../.env"; set +a  # HF_TOKEN for logged-in downloads; never printed
 export HF_HUB_CACHE=${HF_HUB_CACHE:-/tmp/tyleryeh47/hf-models}  # node-local, so about 15 GB downloads in each job
 python -c "import torch; assert torch.cuda.is_available(), 'no GPU'"
 m=Qwen/Qwen2.5-7B-Instruct
