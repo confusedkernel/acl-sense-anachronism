@@ -1,0 +1,428 @@
+item_id	set	word	era	source	seen_in_v1	style	topic_word	work
+LQ001	late_qing	交通	modern	llm	0	classical	0	皇朝經世文三編
+LQ005	late_qing	交通	old	llm	1	classical	0	皇朝經世文新編續集
+LQ012	late_qing	交通	modern	llm	1	classical	0	皇朝經世文新編續集
+LQ019	late_qing	交通	modern	llm	0	classical	0	皇朝經世文新編
+LQ021	late_qing	交通	old	llm	1	classical	0	皇朝經世文三編
+LQ037	late_qing	交通	old	llm	1	classical	0	太炎文錄初編
+LQ049	late_qing	交通	old	llm	1	classical	0	皇朝經世文三編
+LQ053	late_qing	交通	modern	llm	1	classical	1	皇朝經世文新編續集
+LQ072	late_qing	交通	old	llm	1	classical	0	皇朝經世文新編續集
+LQ076	late_qing	交通	modern	llm	1	classical	1	皇朝經世文新編
+LQ091	late_qing	交通	old	llm	1	classical	0	太炎文錄初編
+LQ097	late_qing	交通	unclear	llm	1	classical	0	桐城吳先生文集
+LQ104	late_qing	交通	modern	llm	1	classical	1	皇朝經世文新編
+LQ109	late_qing	交通	old	llm	1	classical	0	皇朝經世文新編續集
+LQ115	late_qing	交通	old	llm	1	classical	0	日本國志
+LQ135	late_qing	交通	old	llm	1	classical	0	皇朝經世文新編續集
+LQ137	late_qing	交通	old	llm	0	classical	0	皇朝經世文新編
+LQ149	late_qing	交通	old	llm	1	classical	0	皇朝經世文新編續集
+LQ173	late_qing	交通	old	llm	1	classical	0	太炎文錄初編
+LQ176	late_qing	交通	old	llm	0	classical	1	皇朝經世文三編
+LQ185	late_qing	交通	unclear	llm	0	classical	1	皇朝經世文三編
+LQ196	late_qing	交通	modern	llm	1	classical	0	皇朝經世文新編
+LQ198	late_qing	交通	unclear	llm	0	classical	0	皇朝經世文新編
+LR003	late_qing	交通	modern	llm	0	classical	1	皇朝經世文三編
+LR005	late_qing	交通	old	llm	0	classical	0	皇朝經世文新編續集
+LR006	late_qing	交通	modern	llm	0	classical	0	皇朝經世文三編
+LR009	late_qing	交通	old	llm	0	classical	0	皇朝經世文新編續集
+LR012	late_qing	交通	old	llm	0	classical	1	太炎文錄初編
+LR013	late_qing	交通	both	llm	0	classical	0	皇朝經世文新編續集
+LR014	late_qing	交通	modern	llm	0	classical	1	皇朝經世文新編
+LR018	late_qing	交通	unclear	llm	0	classical	0	桐城吳先生文集
+LR021	late_qing	交通	old	llm	0	classical	0	太炎文錄初編
+LR023	late_qing	交通	modern	llm	0	classical	0	皇朝經世文三編
+LR029	late_qing	交通	modern	llm	0	classical	0	皇朝經世文新編續集
+LR031	late_qing	交通	modern	llm	0	classical	1	皇朝經世文三編
+LR032	late_qing	交通	old	llm	0	classical	0	皇朝經世文新編
+LR035	late_qing	交通	old	llm	0	classical	0	皇朝經世文新編續集
+LR037	late_qing	交通	old	llm	0	classical	1	皇朝經世文新編
+LR043	late_qing	交通	both	llm	0	classical	0	日本國志
+LR044	late_qing	交通	modern	llm	0	classical	1	日本國志
+LR047	late_qing	交通	modern	llm	0	classical	1	皇朝經世文新編
+LR058	late_qing	交通	modern	llm	0	classical	1	皇朝經世文新編
+LR059	late_qing	交通	old	llm	0	classical	0	皇朝經世文新編續集
+LR061	late_qing	交通	old	llm	0	classical	0	太炎文錄初編
+LR064	late_qing	交通	unclear	llm	0	classical	0	皇朝經世文新編
+LR065	late_qing	交通	modern	llm	0	classical	0	太炎文錄初編
+LR067	late_qing	交通	old	llm	0	classical	1	庸庵文外編
+LR073	late_qing	交通	old	llm	0	classical	0	太炎文錄初編
+LR077	late_qing	交通	both	llm	0	classical	0	皇朝經世文新編續集
+LR078	late_qing	交通	modern	llm	0	classical	0	皇朝經世文三編
+LR079	late_qing	交通	old	llm	0	classical	1	皇朝經世文新編
+LR080	late_qing	交通	modern	llm	0	classical	1	皇朝經世文新編
+LR085	late_qing	交通	both	llm	0	classical	0	皇朝經世文新編續集
+LR088	late_qing	交通	unclear	llm	0	classical	0	外交通義
+LR091	late_qing	交通	modern	llm	0	classical	0	日本國志
+LR099	late_qing	交通	old	llm	0	classical	0	弢園文錄外編
+LR103	late_qing	交通	modern	llm	0	classical	1	皇朝經世文新編
+LR106	late_qing	交通	old	llm	0	classical	0	皇朝經世文三編
+LR107	late_qing	交通	old	llm	0	classical	1	皇朝經世文三編
+LR111	late_qing	交通	modern	llm	0	classical	1	皇朝經世文三編
+LR114	late_qing	交通	modern	llm	0	classical	1	皇朝經世文三編
+LR120	late_qing	交通	modern	llm	0	classical	0	皇朝經世文新編
+LR124	late_qing	交通	modern	llm	0	classical	1	皇朝經世文新編
+LR125	late_qing	交通	unclear	llm	0	classical	1	皇朝經世文新編
+LR126	late_qing	交通	old	llm	0	classical	1	皇朝經世文新編
+LR128	late_qing	交通	old	llm	0	classical	1	皇朝經世文新編
+LR129	late_qing	交通	old	llm	0	classical	0	皇朝經世文新編續集
+LR133	late_qing	交通	old	llm	0	classical	0	皇朝經世文新編
+LR135	late_qing	交通	old	llm	0	classical	0	皇朝經世文新編
+LR136	late_qing	交通	old	llm	0	classical	1	皇朝經世文新編
+LR138	late_qing	交通	unclear	llm	0	classical	0	皇朝經世文新編續集
+LR142	late_qing	交通	modern	llm	0	classical	0	皇朝經世文三編
+LR147	late_qing	交通	modern	llm	0	classical	1	皇朝經世文三編
+LR148	late_qing	交通	unclear	llm	0	classical	1	皇朝經世文三編
+LR151	late_qing	交通	old	llm	0	classical	1	皇朝經世文新編
+LR153	late_qing	交通	modern	llm	0	classical	1	皇朝經世文三編
+LR156	late_qing	交通	modern	llm	0	classical	1	皇朝經世文新編續集
+LR170	late_qing	交通	not_word	llm	0	classical	0	皇朝經世文新編續集
+LR177	late_qing	交通	modern	llm	0	classical	0	皇朝經世文新編續集
+LR179	late_qing	交通	old	llm	0	classical	0	皇朝經世文新編
+LR180	late_qing	交通	modern	llm	0	classical	0	皇朝經世文新編續集
+LR187	late_qing	交通	old	llm	0	classical	0	皇朝經世文新編
+LR190	late_qing	交通	old	llm	0	classical	0	皇朝經世文新編
+LR191	late_qing	交通	old	llm	0	classical	0	太炎文錄初編
+LR198	late_qing	交通	unclear	llm	0	classical	0	皇朝經世文新編
+LR203	late_qing	交通	modern	llm	0	classical	1	皇朝經世文三編
+LR213	late_qing	交通	both	llm	0	classical	0	皇朝經世文三編
+LR228	late_qing	交通	old	llm	0	classical	0	桐城吳先生文集
+LQ011	late_qing	經濟	old	llm	1	classical	0	勸學篇
+LQ015	late_qing	經濟	old	llm	1	classical	0	皇朝經世文新編
+LQ031	late_qing	經濟	old	llm	1	classical	0	皇朝經世文新編
+LQ034	late_qing	經濟	old	llm	0	classical	0	皇朝經世文新編續集
+LQ048	late_qing	經濟	old	llm	1	classical	0	皇朝經世文新編續集
+LQ074	late_qing	經濟	old	llm	1	classical	0	無邪堂答問
+LQ075	late_qing	經濟	old	llm	1	classical	0	皇朝經世文三編
+LQ082	late_qing	經濟	old	llm	1	classical	0	皇朝經世文三編
+LQ101	late_qing	經濟	modern	llm	1	classical	0	日本國志
+LQ113	late_qing	經濟	unclear	llm	1	classical	0	皇朝經世文三編
+LQ121	late_qing	經濟	modern	llm	1	classical	0	皇朝經世文新編續集
+LQ126	late_qing	經濟	old	llm	1	classical	0	皇朝經世文新編
+LQ127	late_qing	經濟	modern	llm	1	classical	0	皇朝經世文新編續集
+LQ129	late_qing	經濟	old	llm	1	classical	0	桐城吳先生文集
+LQ133	late_qing	經濟	old	llm	1	classical	0	皇朝經世文三編
+LQ148	late_qing	經濟	old	llm	1	classical	0	勸學篇
+LQ156	late_qing	經濟	modern	llm	0	classical	0	皇朝經世文新編續集
+LQ168	late_qing	經濟	unclear	llm	1	classical	0	皇朝經世文新編
+LQ171	late_qing	經濟	old	llm	1	classical	0	皇朝經世文三編
+LQ177	late_qing	經濟	old	llm	1	classical	0	無邪堂答問
+LQ186	late_qing	經濟	old	llm	1	classical	0	弢園文錄外編
+LQ202	late_qing	經濟	old	llm	1	classical	0	皇朝經世文三編
+LQ204	late_qing	經濟	old	llm	1	classical	0	皇朝經世文新編續集
+LQ210	late_qing	經濟	unclear	llm	0	classical	0	桐城吳先生文集
+LR004	late_qing	經濟	modern	llm	0	classical	0	皇朝經世文新編續集
+LR010	late_qing	經濟	modern	llm	0	classical	0	皇朝經世文新編
+LR015	late_qing	經濟	old	llm	0	classical	0	皇朝經世文新編續集
+LR016	late_qing	經濟	old	llm	0	classical	0	皇朝經世文新編續集
+LR024	late_qing	經濟	old	llm	0	classical	0	皇朝經世文新編續集
+LR025	late_qing	經濟	old	llm	0	classical	0	皇朝經世文新編續集
+LR026	late_qing	經濟	old	llm	0	classical	0	皇朝經世文新編
+LR028	late_qing	經濟	old	llm	0	classical	0	無邪堂答問
+LR034	late_qing	經濟	old	llm	0	classical	0	弢園文錄外編
+LR039	late_qing	經濟	old	llm	0	classical	0	無邪堂答問
+LR040	late_qing	經濟	old	llm	0	classical	0	皇朝經世文新編續集
+LR042	late_qing	經濟	unclear	llm	0	classical	0	日本國志
+LR046	late_qing	經濟	old	llm	0	classical	0	皇朝經世文新編續集
+LR050	late_qing	經濟	old	llm	0	classical	0	勸學篇
+LR051	late_qing	經濟	modern	llm	0	classical	0	皇朝經世文新編續集
+LR053	late_qing	經濟	old	llm	0	classical	0	皇朝經世文新編續集
+LR054	late_qing	經濟	old	llm	0	classical	0	皇朝經世文三編
+LR057	late_qing	經濟	old	llm	0	classical	0	皇朝經世文新編續集
+LR066	late_qing	經濟	modern	llm	0	classical	0	皇朝經世文新編續集
+LR070	late_qing	經濟	modern	llm	0	classical	0	皇朝經世文三編
+LR071	late_qing	經濟	old	llm	0	classical	0	皇朝經世文新編續集
+LR074	late_qing	經濟	old	llm	0	classical	0	皇朝經世文三編
+LR075	late_qing	經濟	old	llm	0	classical	0	弢園文錄外編
+LR076	late_qing	經濟	unclear	llm	0	classical	0	桐城吳先生文集
+LR081	late_qing	經濟	old	llm	0	classical	0	弢園文錄外編
+LR082	late_qing	經濟	old	llm	0	classical	0	皇朝經世文三編
+LR086	late_qing	經濟	old	llm	0	classical	0	皇朝經世文新編續集
+LR090	late_qing	經濟	old	llm	0	classical	0	皇朝經世文新編
+LR093	late_qing	經濟	modern	llm	0	classical	0	皇朝經世文新編續集
+LR094	late_qing	經濟	old	llm	0	classical	0	皇朝經世文新編續集
+LR095	late_qing	經濟	old	llm	0	classical	0	皇朝經世文新編續集
+LR096	late_qing	經濟	not_word	llm	0	classical	0	太炎文錄初編
+LR098	late_qing	經濟	old	llm	0	classical	0	皇朝經世文新編
+LR100	late_qing	經濟	unclear	llm	0	classical	0	皇朝經世文新編續集
+LR102	late_qing	經濟	old	llm	0	classical	0	皇朝經世文新編續集
+LR104	late_qing	經濟	old	llm	0	classical	0	皇朝經世文新編續集
+LR110	late_qing	經濟	old	llm	0	classical	0	無邪堂答問
+LR113	late_qing	經濟	modern	llm	0	classical	0	日本國志
+LR116	late_qing	經濟	old	llm	0	classical	0	皇朝經世文新編續集
+LR117	late_qing	經濟	old	llm	0	classical	0	庸庵文外編
+LR118	late_qing	經濟	old	llm	0	classical	0	桐城吳先生文集
+LR121	late_qing	經濟	old	llm	0	classical	0	弢園文錄外編
+LR130	late_qing	經濟	old	llm	0	classical	0	皇朝經世文新編續集
+LR134	late_qing	經濟	old	llm	0	classical	0	庸庵文外編
+LR137	late_qing	經濟	old	llm	0	classical	0	弢園文錄外編
+LR139	late_qing	經濟	unclear	llm	0	classical	0	桐城吳先生文集
+LR140	late_qing	經濟	old	llm	0	classical	0	皇朝經世文新編續集
+LR141	late_qing	經濟	modern	llm	0	classical	0	皇朝經世文三編
+LR143	late_qing	經濟	modern	llm	0	classical	0	皇朝經世文三編
+LR146	late_qing	經濟	old	llm	0	classical	0	皇朝經世文三編
+LR149	late_qing	經濟	modern	llm	0	classical	0	皇朝經世文新編
+LR152	late_qing	經濟	modern	llm	0	classical	0	皇朝經世文新編續集
+LR155	late_qing	經濟	modern	llm	0	classical	0	皇朝經世文三編
+LR157	late_qing	經濟	modern	llm	0	classical	0	皇朝經世文新編續集
+LR158	late_qing	經濟	old	llm	0	classical	0	皇朝經世文新編
+LR163	late_qing	經濟	old	llm	0	classical	0	皇朝經世文三編
+LR164	late_qing	經濟	old	llm	0	classical	0	皇朝經世文新編續集
+LR165	late_qing	經濟	old	llm	0	classical	0	庸庵文外編
+LR167	late_qing	經濟	modern	llm	0	classical	0	皇朝經世文新編續集
+LR168	late_qing	經濟	old	llm	0	classical	0	弢園文錄外編
+LR169	late_qing	經濟	old	llm	0	classical	0	弢園文錄外編
+LR172	late_qing	經濟	old	llm	0	classical	0	皇朝經世文新編續集
+LR173	late_qing	經濟	old	llm	0	classical	0	皇朝經世文新編續集
+LR175	late_qing	經濟	unclear	llm	0	classical	0	皇朝經世文新編
+LR176	late_qing	經濟	old	llm	0	classical	0	皇朝經世文新編
+LR178	late_qing	經濟	old	llm	0	classical	0	皇朝經世文三編
+LR185	late_qing	經濟	old	llm	0	classical	0	皇朝經世文新編續集
+LR188	late_qing	經濟	modern	llm	0	classical	0	皇朝經世文新編續集
+LR192	late_qing	經濟	old	llm	0	classical	0	皇朝經世文三編
+LR193	late_qing	經濟	old	llm	0	classical	0	皇朝經世文新編
+LR195	late_qing	經濟	old	llm	0	classical	0	皇朝經世文新編
+LR197	late_qing	經濟	old	llm	0	classical	0	弢園文錄外編
+LR200	late_qing	經濟	old	llm	0	classical	0	皇朝經世文三編
+LR201	late_qing	經濟	old	llm	0	classical	0	勸學篇
+LR205	late_qing	經濟	old	llm	0	classical	0	皇朝經世文三編
+LR207	late_qing	經濟	old	llm	0	classical	0	皇朝經世文三編
+LR209	late_qing	經濟	old	llm	0	classical	0	皇朝經世文新編續集
+LR210	late_qing	經濟	old	llm	0	classical	0	弢園文錄外編
+LR212	late_qing	經濟	modern	llm	0	classical	0	皇朝經世文新編續集
+LR215	late_qing	經濟	old	llm	0	classical	0	皇朝經世文新編續集
+LR217	late_qing	經濟	old	llm	0	classical	0	皇朝經世文三編
+LR218	late_qing	經濟	old	llm	0	classical	0	弢園文錄外編
+LR219	late_qing	經濟	old	llm	0	classical	0	無邪堂答問
+LR220	late_qing	經濟	old	llm	0	classical	0	無邪堂答問
+LR223	late_qing	經濟	old	llm	0	classical	0	皇朝經世文三編
+LR224	late_qing	經濟	modern	llm	0	classical	0	皇朝經世文新編續集
+LR225	late_qing	經濟	modern	llm	0	classical	0	皇朝經世文新編續集
+LR227	late_qing	經濟	old	llm	0	classical	0	皇朝經世文新編
+LR230	late_qing	經濟	old	llm	0	classical	0	皇朝經世文新編
+LR233	late_qing	經濟	old	llm	0	classical	0	皇朝經世文新編續集
+交通-Es012	premodern	交通	old	llm	1	classical	0	KR1c0066
+交通-Es020	premodern	交通	old	llm	1	classical	0	KR2a0007
+交通-Es024	premodern	交通	old	llm	1	classical	0	KR2a0007
+交通-Es028	premodern	交通	old	llm	1	classical	0	KR2b0003
+交通-Es038	premodern	交通	old	llm	1	classical	0	KR3e0006
+交通-Es041	premodern	交通	old	llm	1	classical	0	KR3j0023
+交通-Es045	premodern	交通	old	llm	1	classical	0	KR2a0002
+交通-Es078	premodern	交通	old	llm	1	classical	0	KR2i0006
+交通-Es085	premodern	交通	old	llm	1	classical	0	KR3e0005
+交通-Es092	premodern	交通	old	llm	1	classical	0	KR3l0099
+交通-Ls009	premodern	交通	old	llm	1	classical	0	KR2f0020
+交通-Ls013	premodern	交通	old	llm	1	classical	0	KR2f0039
+交通-Ls023	premodern	交通	old	llm	1	classical	0	KR3a0080
+交通-Ls031	premodern	交通	old	llm	1	classical	0	KR3e0085
+交通-Ls039	premodern	交通	old	llm	1	classical	0	KR3k0046
+交通-Ls048	premodern	交通	old	llm	1	classical	0	KR3k0052
+交通-Ls065	premodern	交通	old	llm	1	classical	0	KR2b0040
+交通-Ls081	premodern	交通	old	llm	1	classical	0	KR2k0046
+交通-Ls082	premodern	交通	old	llm	1	classical	0	KR2k0049
+交通-Ls100	premodern	交通	old	llm	1	classical	0	KR4i0062
+交通-Ms006	premodern	交通	old	llm	1	classical	0	KR2a0026
+交通-Ms008	premodern	交通	old	llm	1	classical	0	KR3e0002
+交通-Ms018	premodern	交通	old	llm	1	classical	0	KR2a0030
+交通-Ms019	premodern	交通	old	llm	1	classical	0	KR2a0032
+交通-Ms038	premodern	交通	old	llm	1	classical	0	KR2b0025
+交通-Ms045	premodern	交通	old	llm	1	classical	0	KR2c0004
+交通-Ms061	premodern	交通	old	llm	1	classical	0	KR2i0019
+交通-Ms073	premodern	交通	old	llm	1	classical	0	KR3k0012
+交通-Ms079	premodern	交通	old	llm	1	classical	0	KR3k0013
+交通-Ms088	premodern	交通	old	llm	1	classical	0	KR4d0079
+文化-Es002	premodern	文化	old	llm	1	classical	0	KR3a0007
+文化-Es003	premodern	文化	old	llm	1	classical	0	KR2a0017
+文化-Es004	premodern	文化	old	llm	1	classical	0	KR2i0003
+文化-Es006	premodern	文化	old	llm	1	classical	0	KR4h0001
+文化-Es007	premodern	文化	old	llm	1	classical	0	KR4h0001
+文化-Ls034	premodern	文化	old	llm	1	classical	0	KR4e0171
+文化-Ls035	premodern	文化	old	llm	1	vernacular	0	KR4e0173
+文化-Ls037	premodern	文化	old	llm	1	classical	0	KR4e0191
+文化-Ls067	premodern	文化	old	llm	1	classical	0	KR2k0056
+文化-Ls080	premodern	文化	old	llm	1	classical	0	KR3k0055
+文化-Ls098	premodern	文化	old	llm	1	classical	0	KR4h0160
+文化-Ms012	premodern	文化	not_word	llm	1	classical	0	KR2b0019
+文化-Ms017	premodern	文化	old	llm	1	classical	0	KR2g0025
+文化-Ms073	premodern	文化	old	llm	1	vernacular	0	KR4d0517
+文化-Ms076	premodern	文化	old	llm	1	classical	0	KR4d0564
+民主-Es001	premodern	民主	old	llm	1	classical	0	KR1b0001
+民主-Es002	premodern	民主	old	llm	1	classical	0	KR1b0001
+民主-Es004	premodern	民主	old	llm	1	classical	0	KR1b0001
+民主-Es023	premodern	民主	old	llm	1	classical	0	KR2d0001
+民主-Ls042	premodern	民主	old	llm	1	classical	0	KR4h0123
+民主-Ls049	premodern	民主	old	llm	1	classical	0	KR4h0134
+民主-Ls065	premodern	民主	old	llm	1	classical	0	KR2k0042
+民主-Ls096	premodern	民主	not_word	llm	1	classical	0	KR3k0059
+民主-Ms013	premodern	民主	old	llm	1	classical	0	KR2b0007
+民主-Ms019	premodern	民主	old	llm	1	classical	0	KR2b0023
+民主-Ms079	premodern	民主	old	llm	1	classical	0	KR4d0146
+社會-Ls005	premodern	社會	old	llm	1	classical	0	KR3j0186
+社會-Ls006	premodern	社會	old	llm	1	classical	0	KR3j0186
+社會-Ls008	premodern	社會	old	llm	1	classical	0	KR4e0151
+社會-Ls011	premodern	社會	old	llm	1	classical	0	KR4e0203
+社會-Ls013	premodern	社會	old	llm	1	classical	0	KR4e0231
+社會-Ls014	premodern	社會	old	llm	1	classical	0	KR4e0231
+社會-Ls017	premodern	社會	old	llm	1	classical	0	KR2f0006
+社會-Ls021	premodern	社會	old	llm	1	classical	0	KR2k0044
+社會-Ls022	premodern	社會	old	llm	1	classical	0	KR2k0048
+社會-Ls028	premodern	社會	old	llm	1	classical	0	KR3h0070
+社會-Ls030	premodern	社會	old	llm	1	classical	0	KR3j0161
+社會-Ls031	premodern	社會	old	llm	1	classical	0	KR3k0055
+社會-Ms001	premodern	社會	old	llm	1	classical	0	KR2a0026
+社會-Ms002	premodern	社會	old	llm	1	classical	0	KR3c0006
+社會-Ms003	premodern	社會	old	llm	1	classical	0	KR2a0032
+社會-Ms004	premodern	社會	old	llm	1	classical	0	KR2i0016
+社會-Ms005	premodern	社會	old	llm	1	classical	0	KR2k0120
+社會-Ms007	premodern	社會	old	llm	1	classical	0	KR3a0064
+社會-Ms008	premodern	社會	old	llm	1	classical	0	KR3a0064
+社會-Ms009	premodern	社會	old	llm	1	classical	0	KR3a0064
+社會-Ms010	premodern	社會	old	llm	1	classical	0	KR3h0016
+社會-Ms013	premodern	社會	old	llm	1	vernacular	0	KR4h0067
+經濟-Es003	premodern	經濟	old	llm	1	classical	0	KR2a0016
+經濟-Es005	premodern	經濟	old	llm	1	classical	0	KR2a0020
+經濟-Es006	premodern	經濟	old	llm	1	classical	0	KR2i0005
+經濟-Es007	premodern	經濟	old	llm	1	classical	0	KR2i0005
+經濟-Es011	premodern	經濟	old	llm	1	classical	0	KR4b0008
+經濟-Es013	premodern	經濟	old	llm	1	classical	0	KR4b0017
+經濟-Ls001	premodern	經濟	old	llm	1	classical	0	KR2a0036
+經濟-Ls004	premodern	經濟	old	llm	1	classical	0	KR2f0039
+經濟-Ls016	premodern	經濟	old	llm	1	classical	0	KR4e0059
+經濟-Ls019	premodern	經濟	old	llm	1	classical	0	KR4e0085
+經濟-Ls025	premodern	經濟	old	llm	1	vernacular	0	KR4e0117
+經濟-Ls035	premodern	經濟	old	llm	1	classical	0	KR4e0227
+經濟-Ls088	premodern	經濟	old	llm	1	classical	0	KR4h0143
+經濟-Ls097	premodern	經濟	old	llm	1	classical	0	KR4h0152
+經濟-Ms019	premodern	經濟	old	llm	1	classical	0	KR3a0108
+經濟-Ms020	premodern	經濟	old	llm	1	classical	0	KR3j0038
+經濟-Ms021	premodern	經濟	old	llm	1	classical	0	KR3k0013
+經濟-Ms026	premodern	經濟	old	llm	1	classical	0	KR3k0025
+經濟-Ms041	premodern	經濟	old	llm	1	classical	0	KR4d0112
+經濟-Ms043	premodern	經濟	old	llm	1	classical	0	KR4d0124
+經濟-Ms065	premodern	經濟	old	llm	1	classical	0	KR4d0353
+經濟-Ms073	premodern	經濟	old	llm	1	classical	0	KR4d0464
+經濟-Ms094	premodern	經濟	old	llm	1	vernacular	0	KR4h0045
+革命-Es004	premodern	革命	old	llm	1	classical	0	KR2a0007
+革命-Es005	premodern	革命	old	llm	1	classical	0	KR2a0007
+革命-Es016	premodern	革命	old	llm	1	classical	0	KR2a0016
+革命-Es022	premodern	革命	old	llm	1	classical	0	KR2a0017
+革命-Es023	premodern	革命	old	llm	1	classical	0	KR2a0020
+革命-Es034	premodern	革命	old	llm	1	classical	0	KR2i0005
+革命-Es042	premodern	革命	old	llm	1	classical	0	KR4b0017
+革命-Es052	premodern	革命	old	llm	1	classical	0	KR4h0001
+革命-Es057	premodern	革命	old	llm	1	classical	0	KR4h0002
+革命-Es065	premodern	革命	old	llm	1	classical	0	KR4h0003
+革命-Ls004	premodern	革命	old	llm	1	classical	0	KR2f0039
+革命-Ls020	premodern	革命	old	llm	1	classical	0	KR3k0045
+革命-Ls021	premodern	革命	old	llm	1	classical	0	KR3k0046
+革命-Ls025	premodern	革命	old	llm	1	classical	0	KR3k0049
+革命-Ls030	premodern	革命	old	llm	1	classical	0	KR3k0051
+革命-Ls033	premodern	革命	old	llm	1	classical	0	KR4e0011
+革命-Ls059	premodern	革命	old	llm	1	classical	0	KR4h0132
+革命-Ls069	premodern	革命	old	llm	1	classical	0	KR2k0044
+革命-Ls089	premodern	革命	old	llm	1	classical	0	KR3k0055
+革命-Ms006	premodern	革命	old	llm	1	classical	0	KR2a0026
+革命-Ms010	premodern	革命	old	llm	1	classical	0	KR2a0026
+革命-Ms017	premodern	革命	old	llm	1	classical	0	KR3l0003
+革命-Ms031	premodern	革命	old	llm	1	classical	0	KR2d0006
+革命-Ms052	premodern	革命	old	llm	1	classical	0	KR2o0017
+革命-Ms059	premodern	革命	old	llm	1	classical	0	KR3k0012
+革命-Ms086	premodern	革命	old	llm	1	classical	0	KR4d0466
+革命-Ms094	premodern	革命	old	llm	1	classical	0	KR4h0022
+發明-Rb001	minguo	發明	old	llm	0	classical	0	續比丘尼傳
+發明-Rb002	minguo	發明	old	llm	0	classical	0	續比丘尼傳
+發明-Rb003	minguo	發明	old	llm	0	classical	0	普陀洛迦新志
+發明-Rb004	minguo	發明	old	llm	0	classical	0	普陀洛迦新志
+發明-Rb005	minguo	發明	old	llm	0	classical	0	普陀洛迦新志
+發明-Rb006	minguo	發明	old	llm	1	classical	0	七塔寺志
+發明-Rb007	minguo	發明	old	llm	1	classical	0	清涼山志
+發明-Rb008	minguo	發明	modern	llm	0	vernacular	0	印度佛學源流略講
+發明-Rb009	minguo	發明	unclear	llm	0	vernacular	0	印度佛學源流略講
+發明-Rb010	minguo	發明	old	llm	0	vernacular	0	印度佛學源流略講
+發明-Rb011	minguo	發明	old	llm	0	vernacular	0	印度佛學源流略講
+發明-Rb012	minguo	發明	old	llm	0	vernacular	0	印度佛學源流略講
+發明-Rb013	minguo	發明	old	llm	0	classical	0	中國佛學源流略講
+發明-Rb014	minguo	發明	old	llm	0	vernacular	0	中國佛學源流略講
+發明-Rb015	minguo	發明	old	llm	0	classical	0	西藏佛學原論及佛學論著選集
+發明-Rb016	minguo	發明	old	llm	0	vernacular	0	因明入正理論講解及相關論著
+發明-Rb017	minguo	發明	old	llm	0	vernacular	0	經論講要
+發明-Rb018	minguo	發明	old	llm	0	classical	0	經論講要
+發明-Rb019	minguo	發明	old	llm	0	classical	0	經論講要
+發明-Rb020	minguo	發明	old	llm	0	classical	0	經論講要
+發明-Rb021	minguo	發明	old	llm	0	classical	0	第一編　佛法總學
+發明-Rb022	minguo	發明	unclear	llm	0	classical	0	第一編　佛法總學
+發明-Rb023	minguo	發明	old	llm	0	vernacular	0	第一編　佛法總學
+發明-Rb024	minguo	發明	old	llm	0	vernacular	0	第二編　五乘共學
+發明-Rb025	minguo	發明	old	llm	0	classical	0	第三編　三乘共學
+發明-Rb026	minguo	發明	old	llm	0	classical	0	第三編　三乘共學
+發明-Rb027	minguo	發明	old	llm	1	classical	0	第四編　大乘通學
+發明-Rb029	minguo	發明	unclear	llm	0	classical	0	第四編　大乘通學
+發明-Rb030	minguo	發明	modern	llm	0	classical	0	第四編　大乘通學
+發明-Rb031	minguo	發明	old	llm	0	classical	0	第五編　法性空慧學
+發明-Rb032	minguo	發明	old	llm	0	classical	0	第五編　法性空慧學
+發明-Rb033	minguo	發明	modern	llm	0	classical	0	第六編　法相唯識學
+發明-Rb034	minguo	發明	old	llm	1	vernacular	0	第六編　法相唯識學
+發明-Rb035	minguo	發明	modern	llm	0	classical	0	第六編　法相唯識學
+發明-Rb036	minguo	發明	modern	llm	0	classical	0	第六編　法相唯識學
+發明-Rb037	minguo	發明	old	llm	1	classical	0	第七編　法界圓覺學
+發明-Rb038	minguo	發明	old	llm	1	classical	0	第七編　法界圓覺學
+發明-Rb039	minguo	發明	old	llm	1	classical	0	第七編　法界圓覺學
+發明-Rb040	minguo	發明	old	llm	1	classical	0	第七編　法界圓覺學
+發明-Rb041	minguo	發明	old	llm	0	classical	0	第七編　法界圓覺學
+發明-Rb042	minguo	發明	modern	llm	0	classical	0	第八編　律釋
+發明-Rb043	minguo	發明	modern	llm	0	vernacular	0	第九編　制議
+發明-Rb044	minguo	發明	modern	llm	0	vernacular	0	第十編　學行
+發明-Rb045	minguo	發明	unclear	llm	1	classical	0	第十一編　宗依論
+發明-Rb046	minguo	發明	old	llm	1	classical	0	第十一編　宗依論
+發明-Rb047	minguo	發明	modern	llm	0	classical	0	第十二編　宗體論
+發明-Rb048	minguo	發明	modern	llm	0	vernacular	0	第十二編　宗體論
+發明-Rb049	minguo	發明	old	llm	0	classical	0	第十三編　宗用論
+發明-Rb050	minguo	發明	old	llm	0	classical	0	第十三編　宗用論
+發明-Rb051	minguo	發明	modern	llm	1	vernacular	0	第十三編　宗用論
+發明-Rb052	minguo	發明	modern	llm	0	vernacular	0	第十三編　宗用論
+發明-Rb053	minguo	發明	old	llm	0	vernacular	0	第十三編　宗用論
+發明-Rb054	minguo	發明	old	llm	0	classical	0	第十四編　支論
+發明-Rb055	minguo	發明	unclear	llm	0	classical	0	第十四編　支論
+發明-Rb057	minguo	發明	unclear	llm	0	classical	0	第十四編　支論
+發明-Rb058	minguo	發明	unclear	llm	0	classical	0	第十四編　支論
+發明-Rb059	minguo	發明	modern	llm	0	vernacular	0	第十五編　時論
+發明-Rb060	minguo	發明	modern	llm	0	vernacular	0	第十五編　時論
+發明-Rb061	minguo	發明	modern	llm	0	classical	0	第十五編　時論
+發明-Rb062	minguo	發明	modern	llm	0	classical	0	第十五編　時論
+發明-Rb063	minguo	發明	modern	llm	0	classical	0	第十五編　時論
+發明-Rb064	minguo	發明	old	llm	0	classical	0	第十六編　書評
+發明-Rb065	minguo	發明	old	llm	0	classical	0	第十六編　書評
+發明-Rb066	minguo	發明	modern	llm	0	classical	0	第十六編　書評
+發明-Rb067	minguo	發明	modern	llm	0	vernacular	0	第十六編　書評
+發明-Rb068	minguo	發明	modern	llm	1	classical	0	第十六編　書評
+發明-Rb069	minguo	發明	old	llm	0	classical	0	第十七編　酬對
+發明-Rb070	minguo	發明	old	llm	0	classical	0	第十七編　酬對
+發明-Rb071	minguo	發明	old	llm	0	vernacular	0	第十七編　酬對
+發明-Rb072	minguo	發明	old	llm	0	classical	0	第十八編　講演
+發明-Rb073	minguo	發明	old	llm	0	vernacular	0	第十八編　講演
+發明-Rb075	minguo	發明	old	llm	0	classical	0	第十八編　講演
+發明-Rb076	minguo	發明	unclear	llm	0	vernacular	0	第十八編　講演
+發明-Rb077	minguo	發明	old	llm	0	classical	0	第十九編　文叢
+發明-Rb078	minguo	發明	old	llm	0	classical	0	第十九編　文叢
+發明-Rb079	minguo	發明	old	llm	0	vernacular	0	第十九編　文叢
+發明-Rb080	minguo	發明	not_word	llm	0	classical	0	第十九編　文叢
+發明-Rb081	minguo	發明	old	llm	0	classical	0	第十九編　文叢
+發明-Rb082	minguo	發明	modern	llm	0	classical	0	太虛大師年譜
+發明-Rb083	minguo	發明	modern	llm	0	vernacular	0	佛在人間
+發明-Rb084	minguo	發明	modern	llm	0	vernacular	0	佛在人間
+發明-Rb085	minguo	發明	old	llm	0	vernacular	0	佛在人間
+發明-Rb086	minguo	發明	modern	llm	0	vernacular	0	學佛三要
+發明-Rb087	minguo	發明	modern	llm	1	vernacular	0	學佛三要
+發明-Rb088	minguo	發明	modern	llm	0	vernacular	0	學佛三要
+發明-Rb089	minguo	發明	modern	llm	0	vernacular	0	學佛三要
+發明-Rb090	minguo	發明	old	llm	0	vernacular	0	以佛法研究佛法
+發明-Rb091	minguo	發明	old	llm	0	vernacular	0	淨土與禪
+發明-Rb092	minguo	發明	modern	llm	1	vernacular	0	我之宗教觀
+發明-Rb093	minguo	發明	old	llm	0	vernacular	0	無諍之辯
+發明-Rb094	minguo	發明	unclear	llm	0	vernacular	0	華雨香雲
+發明-Rb095	minguo	發明	modern	llm	0	classical	0	華雨集（一）
+發明-Rb096	minguo	發明	modern	llm	0	vernacular	0	華雨集（二）
+發明-Rb097	minguo	發明	old	llm	0	classical	0	印度之佛教
+發明-Rb098	minguo	發明	old	llm	0	vernacular	0	中國禪宗史
+發明-Rb099	minguo	發明	modern	llm	0	vernacular	0	大乘廣五蘊論講記
+發明-Rb100	minguo	發明	modern	llm	0	vernacular	0	大乘廣五蘊論講記

@@ -10,7 +10,7 @@ Protocol (Tyler, 2026-12-30): the LLM labels every row; a person checks a random
 | `score.py` | `python score.py validation_sheet.csv` once the sheet is filled |
 | `make_sheet.py` | How the sample was drawn (seeded) |
 
-**Sample.** 92 rows are a random 20% of the 445 rows the version 2 test uses, drawn within each source and word. Late-Qing 革命 and 文化 are left out because that test does not use them. 17 more are a top-up, so that each main word (經濟, 交通, 發明) has at least 10 old and 10 modern rows: a plain 20% gives very few modern 經濟 rows. Report overall agreement from the random rows only.
+**Sample.** 92 rows are a random 20% of the 445 labelled rows behind the version 2 test, drawn within each source and word. Late-Qing 革命 and 文化 are left out because that test does not use them. 17 more are a top-up, so that each main word (經濟, 交通, 發明) has at least 10 old and 10 modern rows: a plain 20% gives very few modern 經濟 rows. Report overall agreement from the random rows only.
 
 **Rules, fixed before any human label.** Answers are compared as old / modern / other.
 

@@ -26,7 +26,7 @@ Dictionary: 教育部《重編國語辭典修訂本》 via [g0v/moedict.tw](http
 
 ## Second pass, by sense (2026-12-30)
 
-`labels_senses_v2_silver.tsv`, 570 rows, for the draft [version 2 test](../mc_test/v2_rules_DRAFT.md). Every distinct late-Qing candidate for 經濟, 交通, 革命, 文化 (327, near-copies merged), plus the pre-modern rows of version 1 for these words, 社會 and 民主 (146), plus the distinct 民國 rows for 發明 in `../data/contexts.tsv` (97: 55 old, 32 modern, 10 unclear or not the word). Labelled with the dictionary sense ids from a 40+40-character window, shuffled, with title, period and earlier label hidden. Same LLM, one pass, **not human annotation**. A person will check a random 20%: see [validation/](validation/README.md).
+`labels_senses_v2_silver.tsv`, 570 rows, for the [version 2 test](../mc_test_v2/RULES.md). Every distinct late-Qing candidate for 經濟, 交通, 革命, 文化 (327, near-copies merged), plus the pre-modern rows of version 1 for these words, 社會 and 民主 (146), plus the distinct 民國 rows for 發明 in `../data/contexts.tsv` (97: 55 old, 32 modern, 10 unclear or not the word). Labelled with the dictionary sense ids from a 40+40-character window, shuffled, with title, period and earlier label hidden. Same LLM, one pass, **not human annotation**. A person will check a random 20%: see [validation/](validation/README.md).
 
 | Late-Qing rows | Old | Modern | Both, unclear or not the word |
 |---|---:|---:|---:|

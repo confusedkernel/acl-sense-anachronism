@@ -2,7 +2,9 @@
 
 For whoever continues this on NCHC, including a new Claude session with no memory of the earlier work. Read this first, then [README.md](README.md) (all folders) and [mc_test/README.md](mc_test/README.md) (rules of the test).
 
-**Next job:** the 7B run is done (2026-12-30) and the test fails again on the pre-modern check (§2). Next, people check the old options (社會 and 民主 first) and a sample of pre-modern labels; then write a revised test with new rules **before** running it (§5, §7).
+**Update, later on 2026-12-30:** version 2 of the test is ready to run; see [mc_test_v2/README.md](mc_test_v2/README.md). The rest of this file describes version 1.
+
+**Next job (done):** the 7B run is done (2026-12-30) and the test fails again on the pre-modern check (§2). Next, people check the old options (社會 and 民主 first) and a sample of pre-modern labels; then write a revised test with new rules **before** running it (§5, §7).
 
 ## 1. The project in short
 
