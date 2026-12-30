@@ -38,7 +38,9 @@ One old, one modern, and 以上皆非, in all 6 orders, as in version 1.
 
 ## Models
 
-Qwen2.5-1.5B-Instruct, Qwen2.5-7B-Instruct, 01-ai/Yi-1.5-9B-Chat. Each is judged separately. Yi was chosen as a second Chinese-capable family that is openly available and needs no custom code.
+Qwen2.5-1.5B-Instruct, Qwen2.5-7B-Instruct, 01-ai/Yi-1.5-9B-Chat, google/gemma-3-12b-it. Each is judged separately. Yi was chosen as a second Chinese-capable family that is openly available and needs no custom code; Gemma 3 as a family from outside China. Four models that differ in many ways cannot support a claim about Chinese vs Western models. If Gemma does badly, weak Classical Chinese is as likely a reason as modern bias.
+
+Change log: Gemma 3 was added on 2026-12-30, after the rules were first committed (7193e5a) but before any model was run. Nothing else changed.
 
 ## Main metric: sense gap
 
