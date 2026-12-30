@@ -84,6 +84,7 @@ Follow-up idea: P1 cannot tell sense from writing style, so look for (A) classic
 | `candidates/cellA_cbeta_classical_style.tsv` | Same style rule on CBETA 民國; often semi-literary modern prose, so a weaker A |
 | `candidates/cellB_premodern_vernacular.tsv` | Vernacular-style hits in kanripo pre-modern text (語錄, 朱子語類): old sense by date |
 | `candidates/cellB_qing_vernacular.tsv` | Vernacular-style hits in Qing ctext; includes 老殘游記 (1900s, modern senses) and modern notes, so not dated by rule |
+| `candidates/v3_search/` | Late-Qing passages for 8 more words, 經濟 and 交通, with a [report](candidates/v3_search/README.md) (2026-12-30) |
 | `candidates/cellB_vernacular_old_sense.tsv` | Keyword-selected hits in CBETA 民國 / Foguangshan; many are modern sense |
 
 Known problems: 文化 is also a Japanese era name (1804–1818); 太炎文錄 has heavy OCR errors; some ctext files contain modern editorial text (長生殿, 學治臆說); 經世文 編 volumes reprint each other.

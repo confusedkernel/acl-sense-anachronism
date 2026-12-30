@@ -31,6 +31,7 @@
 | [mc_test_v2/](mc_test_v2/README.md) | Version 2: run on NCHC, provisional results |
 | [p2_probe/](p2_probe/README.md) | P2 pilot: is the sense in the hidden states? First results |
 | [p2_1_target_control/](p2_1_target_control/README.md) | P2.1: is the P2 effect specific to the target word? Undecided |
+| [p2_2_transfer/](p2_2_transfer/README.md) | P2.2, exploratory: probes trained on 經濟 work on 交通 and back, better than vocabulary |
 | `external/` | Trimmed copy of the moedict dictionary data |
 
 Known data problems (false hits, misdated rows, OCR) are listed in [data/README.md](data/README.md).

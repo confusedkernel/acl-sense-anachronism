@@ -40,3 +40,7 @@ Dictionary: 教育部《重編國語辭典修訂本》 via [g0v/moedict.tw](http
 - **社會:** 11 of 27 pre-modern rows are 社會-2 (association), which the version 1 options did not offer. `sense_era` is `both` for this sense and for 交通-1, because they are still in use; in pre-modern rows they are old by date.
 - **False hits found in version 1's pre-modern rows:** 民主-Ls096 and 文化-Ms012 (文化殿, a hall).
 - `ctx_id` starting `LR` = new row; `seen_in_v1` = 1 if the row was in the version 1 test; `passage` = same number for overlapping pre-modern passages.
+
+## Five candidate words for version 3 (2026-12-30)
+
+`labels_senses_v3_words_silver.tsv`, 483 late-Qing rows for 選舉, 影響, 物理, 生產 and 機關, with senses in `moe_senses_v3_words.tsv` (`era` is our assignment). LLM labels, one pass, **not human annotation**, seen with 34 characters on each side. Built by `label_v3_words.py`. `block` marks hits that lie close together in one source. Counts and advice: [search report](../data/candidates/v3_search/README.md).
