@@ -2,7 +2,7 @@
 
 For whoever continues this on NCHC, including a new Claude session with no memory of the earlier work. Read this first, then [README.md](README.md) (all folders) and [mc_test/README.md](mc_test/README.md) (rules of the test).
 
-**Next job:** run the multiple-choice test on Qwen2.5-7B-Instruct, with nothing changed. The 1.5B run is done and does not need repeating.
+**Next job:** the 7B run is done (2026-12-30) and the test fails again on the pre-modern check (§2). Next, people check the old options (社會 and 民主 first) and a sample of pre-modern labels; then write a revised test with new rules **before** running it (§5, §7).
 
 ## 1. The project in short
 
@@ -22,17 +22,23 @@ The advice so far is to skip the 2027-01-04 ARR deadline and aim for the next cy
 |---|---|---|
 | P1 gloss choice (586 rows) | Qwen2.5-1.5B base | Modern sense on 10% of pre-modern rows (nine words; the plan needed ≥ 30%): **fails G1**. 79% modern on 民國 modern-sense rows: passes G2 |
 | Multiple choice (570 rows) | Qwen2.5-1.5B-Instruct | **Test not valid** under its own rules, so no answer on meaning vs style |
+| Multiple choice (570 rows) | Qwen2.5-7B-Instruct | **Test not valid** again: pre-modern check fails (48% old), 民國 check passes |
 
 Multiple choice, `short` options, mean of the four main words (民主, 革命, 文化, 社會):
 
-| Rows | Modern | Old | Neither | Needed |
-|---|---|---|---|---|
-| Pre-modern, old sense | 55% | 35% | 10% | ≥ 70% old: **fail** |
-| 民國, modern sense | 79% | 1% | 20% | ≥ 70% modern: pass |
-| Late-Qing 文言, modern sense | 95% | 3% | 2% | read only if both checks above pass |
+| Rows | 1.5B modern / old / neither | 7B modern / old / neither | Needed |
+|---|---|---|---|
+| Pre-modern, old sense | 55% / 35% / 10% | 35% / 48% / 17% | ≥ 70% old: **fail** (both) |
+| 民國, modern sense | 79% / 1% / 20% | 76% / 0% / 24% | ≥ 70% modern: pass (both) |
+| Late-Qing 文言, modern sense | 95% / 3% / 2% | 90% / 5% / 5% | read only if both checks above pass |
 
-- **Do not report the 95% as "follows meaning".** The model defaults to modern: with no context it picks modern for all four main words (8 of 9 words overall), and for 54% of late-Qing rows whose sense is old.
-- Over all nine words, the modern rate on pre-modern rows is 34%. It differs from P1's 10%, but model and question format both changed, so the cause is unknown.
+Order agreement 87–91% for 7B (needed ≥ 70%); `letter_mass` 1.00 throughout.
+
+7B, pre-modern old-sense rows, by main word (modern / old / neither): 革命 3 / 93 / 3%, 文化 37 / 63 / 0%, 民主 21 / 29 / **50%**, 社會 **78** / 7 / 15%. 社會's old option is almost never chosen by either model, and half of 民主's rows go to 以上皆非: these two are where to look first. Dropping 社會 would still leave 62% old, and the rules do not allow it anyway.
+
+- **Do not report the 95% (1.5B) or 90% (7B) as "follows meaning".** Both models pick modern for all four main words with no context. 1.5B defaults to modern: with no context it picks modern for all four main words (8 of 9 words overall), and for 54% of late-Qing rows whose sense is old.
+- Over all nine words, 7B picks old on 67% of pre-modern rows (18% modern), so the larger model reads old senses more often; this is not the headline measure.
+- Over all nine words, the 1.5B modern rate on pre-modern rows is 34%. It differs from P1's 10%, but model and question format both changed, so the cause is unknown.
 - Added after seeing the results, so exploratory: within late-Qing texts only, modern-sense rows score as more modern than old-sense rows (AUC 0.87 for 經濟, 7 vs 19 rows; 0.93 for 交通, 10 vs 12 rows). Topic could explain this.
 
 ## 3. Copy the files
@@ -46,6 +52,14 @@ rsync -av --exclude external sense_anachronism_pilot.md exp-acl-anachronism-pilo
 `mc_test/` alone is enough to run the job, but then this file and the background are left behind.
 
 ## 4. Run 7B on NCHC
+
+**Done 2026-12-30** (job 1161361, about 1 minute on one H200). What was used, for rerunning:
+
+- Environment: `/work/tyleryeh47/venvs/t2` (Python 3.13, torch 2.15.0, transformers **5.27.1**; 1.5B used 5.24.1).
+- Model: `/work/tyleryeh47/hf-models` (`HF_HUB_CACHE`). Compute nodes have internet, so the download can run inside a job.
+- `mc_test/nchc_mc.sh` is filled in (account MST114552, 8gpus, normal QOS, one GPU, logs in `/work/tyleryeh47/slurm_logs/`). `mc_test/nchc_setup_smoke.sh` downloads 7B and runs the six-item test (passed: `letter_mass` 1.0).
+
+The original steps follow.
 
 1. **Environment:** Python with `torch` (CUDA build), `transformers`, and `huggingface_hub`. The 1.5B run used Python 3.12, torch 2.15.0 and transformers 5.24.1; other versions are untested.
 2. **Download the model** (about 15 GB) somewhere with internet access, to a disk the compute nodes can read:
@@ -101,7 +115,9 @@ One option to check first is 社會 = 祭祀社神的節日聚會: 1.5B chose it
 ## 7. Still open
 
 - [ ] Tyler: check the `era` column in `mc_test/moe_senses.tsv`. It affects the `moe` summary and which 民國 and late-Qing rows count as old or modern, so it can move the headline too. After a correction, rerun only `mc_summary.py`, not the model
-- [ ] Run 7B-Instruct
+- [x] Run 7B-Instruct (2026-12-30): pre-modern check fails again, 民國 check passes
+- [ ] People check the old `short` options, 社會 and 民主 first, and a sample of their pre-modern labels
+- [ ] Write a revised test with new rules (new options or main words, thresholds) **before** running it; then run it on 1.5B and 7B
 - [ ] Agree the research questions and update the plan
 - [ ] Hidden states (P2, P3): not started. Needs only Qwen2.5-1.5B base and SikuRoBERTa, both already on rainbow
 - [ ] Human annotation: only if the topic looks viable; empty sheets are in `labels/`
