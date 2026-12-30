@@ -14,7 +14,7 @@
 # Gemma 3 is gated: log in once first with `hf auth login`, using an account that has accepted its terms.
 set -e
 source /work/tyleryeh47/venvs/t2/bin/activate
-export HF_HUB_CACHE=${HF_HUB_CACHE:-/work/tyleryeh47/hf-models}
+export HF_HUB_CACHE=${HF_HUB_CACHE:-/tmp/tyleryeh47/hf-models}  # node-local /tmp: models download again in each job
 python -c "import torch; assert torch.cuda.is_available(), 'no GPU'"
 mkdir -p results
 for m in Qwen/Qwen2.5-1.5B-Instruct Qwen/Qwen2.5-7B-Instruct 01-ai/Yi-1.5-9B-Chat google/gemma-3-12b-it; do

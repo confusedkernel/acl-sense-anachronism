@@ -1,0 +1,44 @@
+HEADLINE: rows not used in version 1
+rows	n modern/old	% modern on modern rows	% modern on old rows	gap [95%]
+經濟 + 交通	46/96	92	48	43 [30, 56]
+  經濟	19/67	95	42	53 [36, 67]
+  交通	27/29	89	55	34 [12, 55]
+
+order agreement 0.78 (needs .70)   letter mass 1.000 (needs .90)
+RESULT: USES MORE THAN PERIOD AND STYLE   (PROVISIONAL: no human check applied)
+
+REPORTED ONLY, no pass mark
+rows	n modern/old	% modern on modern rows	% modern on old rows	gap [95%]
+經濟 + 交通, all rows	54/123	93	49	44 [33, 55]
+經濟 + 交通, version 1 rows	8/27	100	49	51 [32, 69]
+發明, all rows	32/55	81	16	65 [47, 80]
+發明, classical style	13/37	69	22	48 [17, 76]
+發明, vernacular style	19/18	89	6	84 [63, 100]
+交通, with a trade/transport word	18/10	94	50	44 [9, 74]
+交通, without a trade/transport word	14/30	86	57	29 [4, 53]
+經濟, 皇朝經世文三編	4/17	100	47	53 [29, 76]
+經濟, 皇朝經世文新編	2/12	100	42	58 [33, 83]
+經濟, 皇朝經世文新編續集	14/27	93	59	34 [11, 56]
+交通, 太炎文錄初編	1/8	0	25	-25 [-62, 0]
+交通, 日本國志	2/1	50	0	50 [0, 100]
+交通, 皇朝經世文三編	12/5	92	80	12 [-25, 60]
+交通, 皇朝經世文新編	11/13	100	46	54 [23, 77]
+交通, 皇朝經世文新編續集	6/10	100	80	20 [0, 50]
+
+Pre-modern rows, old sense (anachronism rate = % modern)
+word	n	% modern	% old	% none	no context
+交通	30	27	70	3	modern
+文化	14	50	50	0	modern
+民主	10	50	10	40	modern
+社會	22	64	36	0	modern
+經濟	23	17	83	0	modern
+革命	27	37	63	0	modern
+
+All choices on the main rows
+word	rows	n	% modern	% old	% none
+經濟	modern	22	95	5	0
+經濟	old	83	42	58	0
+交通	modern	32	91	9	0
+交通	old	40	55	45	0
+發明	modern	32	81	19	0
+發明	old	55	16	84	0
